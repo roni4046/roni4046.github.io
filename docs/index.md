@@ -9,6 +9,7 @@ Catatan kerja dan tutorial pemecahan masalah untuk tim IT Support yang mendampin
 
 | Kebutuhan | Buka |
 |---|---|
+| Pasang SIMRS Khanza dari awal | [Panduan pemasangan](pemasangan/index.md) |
 | Baru pakai dokumentasi ini | [Cara pakai](panduan/cara-pakai.md) |
 | Ada gangguan sekarang | [Alur penanganan](panduan/alur-support.md) dan [format laporan](panduan/standar-laporan.md) |
 | Mau mencari kasus yang pernah terjadi | [Daftar kasus](pemecahan-masalah/index.md) |

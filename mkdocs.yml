@@ -50,6 +50,10 @@ nav:
       - Cara pakai dokumentasi ini: panduan/cara-pakai.md
       - Alur penanganan gangguan: panduan/alur-support.md
       - Format laporan masalah: panduan/standar-laporan.md
+  - Panduan Pemasangan:
+      - Ringkasan & arsitektur: pemasangan/index.md
+      - Sisi server (Ubuntu): pemasangan/server.md
+      - Sisi client (komputer petugas): pemasangan/client.md
   - Lingkungan Sistem:
       - Gambaran sistem: lingkungan/gambaran-sistem.md
       - Akun dan akses: lingkungan/akun-dan-akses.md

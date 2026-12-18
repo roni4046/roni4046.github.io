@@ -36,7 +36,7 @@ Isi sendiri sesuai kondisi di lapangan.
 |---|---|---|
 | `<diisi>` | `<diisi>` | `<diisi>` |
 
-Menurut keterangan resmi proyek, SIMRS Khanza adalah perangkat lunak manajemen rumah sakit, klinik, dan puskesmas yang sumbernya tersedia dan dapat digunakan tanpa biaya, dengan ketentuan penggunaan tertentu. Rinciannya ada di [tautan resmi](../referensi/tautan.md).
+Menurut keterangan resmi proyek, SIMRS Khanza adalah perangkat lunak manajemen rumah sakit, klinik, dan puskesmas yang sumbernya tersedia dan dapat digunakan tanpa biaya, dengan ketentuan penggunaan tertentu. Rinciannya ada di [tautan resmi](../referensi/tautan.md). Untuk gambaran arsitektur dan langkah pemasangan lengkap, buka [Panduan Pemasangan](../pemasangan/index.md).
 
 !!! note "Kenapa halaman ini sengaja kosong?"
     Supaya kamu mengisi sesuai lingkunganmu sendiri. Meniru konfigurasi orang lain sering menyesatkan karena tiap rumah sakit punya versi dan jaringan berbeda.

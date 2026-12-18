@@ -1,0 +1,34 @@
+# Pemasangan sisi client (komputer petugas)
+
+Komputer client menjalankan aplikasi desktop Khanza untuk input data harian.
+
+!!! warning "Jangan tempel kata sandi asli di sini"
+    Nilai di dalam `setting/database.xml` sudah dienkripsi. Jangan pernah menuliskan kata sandi atau IP asli ke halaman publik ini. Pakai contoh seperti `<diisi>` bila perlu mendokumentasikan.
+
+## 1. Pasang Java 25 (JDK 25)
+
+Pada repositori resmi terbaru `mas-elkhanza/SIMRS-Khanza`, konfigurasi kompilasi (`nbproject/project.properties`) sudah menggunakan target **Java 25** (`javac.source=25` dan `javac.target=25`).
+
+* Unduh dan pasang **JDK 25** (misalnya Oracle JDK 25 atau OpenJDK 25).
+* Di Windows, atur *Environment Variables* (pengaturan jalur program sistem): buat variabel `JAVA_HOME` mengarah ke folder instalasi JDK 25, lalu tambahkan `%JAVA_HOME%\bin` ke variabel `Path`.
+* Cek di Command Prompt/Terminal dengan `java -version` untuk memastikan versi 25 sudah aktif. *(Catatan: jika Anda memakai paket rilis Khanza versi lama sebelum pembaruan terbaru, versinya mungkin masih memakai Java 8 atau 11; cocokkan dengan rilis yang Anda pakai).*
+
+## 2. Siapkan Folder Aplikasi & Pendukung
+
+* Salin folder aplikasi Khanza (hasil build `.jar` beserta folder `lib`, `report`, `setting`, dan lainnya) ke komputer client.
+* Pastikan font **Tahoma** terpasang agar tata letak formulir tidak berantakan, dan pasang driver printer (kasir/label/dokumen) sesuai meja layanan.
+
+## 3. Atur Koneksi Server di `setting/database.xml`
+
+* File `setting/database.xml` menyimpan alamat `HOST` (IP Server Ubuntu), `DATABASE` (`sik`), `PORT` (`3306`), `USER`, `PAS` (kata sandi), serta `HOSTHYBRIDWEB` dan `PORTWEB` (`80`).
+* Isi di dalam file ini **dienkripsi** (diubah jadi kode acak seperti `5k7+C7EnUw9nUv2Nix+DBA==`), jadi jangan mengetik IP atau kata sandi secara polos.
+* Gunakan alat enkripsi teks bawaan paket Khanza (atau salin file `database.xml` dari satu client yang sudah berhasil dikonfigurasi), isi dengan IP Server Ubuntu dan akun database yang tadi dibuat di server, lalu tempel kode hasilnya ke `setting/database.xml`.
+
+## 4. Uji Jaringan & Jalankan Aplikasi
+
+* Pastikan client terhubung ke jaringan lokal yang sama dengan server (`ping IP_SERVER` berhasil).
+* Jalankan file aplikasi utama (`.jar` atau skrip peluncur `.bat`/`.sh`), lalu masuk menggunakan akun petugas yang terdaftar di database.
+
+---
+
+Kembali ke [ringkasan pemasangan](index.md) atau lihat [pemasangan sisi server](server.md).
