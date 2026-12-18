@@ -17,9 +17,10 @@ BULAN = [
 
 def on_page_markdown(markdown, page, config, files):
     try:
-        repo = Path(config.docs_dir).parent
+        repo = Path(config.docs_dir).parent.resolve()
+        berkas = Path(page.file.abs_src_path).resolve().relative_to(repo).as_posix()
         hasil = subprocess.run(
-            ["git", "log", "-1", "--format=%cI", "--", page.file.src_path],
+            ["git", "log", "-1", "--format=%cI", "--", berkas],
             cwd=repo,
             capture_output=True,
             text=True,
