@@ -39,6 +39,8 @@ markdown_extensions:
       permalink: true
   - tables
   - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
@@ -67,6 +69,7 @@ nav:
   - Tutorial Lanjutan:
       - Update database SIMRS Khanza: tutorial/update-database.md
       - Update folder webapps SIMRS Khanza: tutorial/update-webapps.md
+      - Build ulang dengan VS Code + Copilot: tutorial/rebuild-dengan-copilot.md
   - Checklist:
       - Checklist harian: checklist/harian.md
       - Checklist backup: checklist/backup.md
