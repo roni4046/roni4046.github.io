@@ -10,7 +10,7 @@ Pada metode **Reverse Rsync** ini, folder `webapps` terbaru dari GitHub (`webapp
 ```mermaid
 flowchart LR
     OLD["SOURCE: /var/www/html/webapps\n(Produksi Lama: conf, index.php, berkas pasien)"] -->|"rsync --ignore-existing\n(hanya isi yang belum ada di target)"| NEW["TARGET: /var/www/html/webapps2\n(GitHub Baru: conf & index.php sudah dihapus)"]
-    NEW -->|"1. Kode PHP baru tetap utuh\n2. conf, index.php & berkas lama masuk"| SWAP["Tukar Nama Folder\nwebapps -> backup\nwebapps2 -> webapps"]
+    NEW -->|"1. Kode PHP baru tetap utuh\n2. conf, index.php & berkas lama masuk"| SWAP["Tukar Nama Folder\nwebapps -> webapps3\nwebapps2 -> webapps"]
 ```
 
 ## Mengapa Logika Ini Berhasil?
@@ -156,24 +156,35 @@ Saat simulasi berjalan, periksa output di layar: pastikan baris seperti `>f+++++
 
 ---
 
-## Langkah 6: Tukar Folder (`webapps2` Menjadi `webapps` Aktif) & Atur Izin
+## Langkah 6: Cek Dulu Isi Folder `conf` di `webapps2`
 
-Setelah `rsync` selesai dan Anda cek `ls -la /var/www/html/webapps2/conf` sudah berisi `conf.php` produksi, tukar folder lama dengan folder baru secara cepat lalu atur kepemilikan Apache (`www-data`):
+Setelah `rsync` selesai, pastikan folder `conf` di `webapps2` sudah berisi `conf.php` produksi sebelum menukar nama folder. Jangan lanjut kalau file itu belum ada.
 
 ```bash
-sudo mv /var/www/html/webapps /var/www/backup_simrs/webapps_lama_sebelum_swap
+ls -la /var/www/html/webapps2/conf
+```
+
+## Langkah 7: Tukar Nama Folder dan Samakan dengan `database.xml` Client
+
+Ubah nama folder produksi lama menjadi `webapps3` sebagai cadangan, lalu ubah `webapps2` yang sudah di-*reverse rsync* menjadi `webapps`. Nama folder aktif harus tetap `webapps`, karena `setting/database.xml` di komputer petugas menyimpan nilai `HYBRIDWEB` = `webapps`. Kalau nama foldernya berbeda, fitur antrean, cetak web, dan bridging bisa salah arah.
+
+```bash
+sudo mv /var/www/html/webapps /var/www/html/webapps3
 sudo mv /var/www/html/webapps2 /var/www/html/webapps
 sudo chown -R www-data:www-data /var/www/html/webapps
 sudo chmod -R 755 /var/www/html/webapps
 ```
+
+!!! note "Kenapa tidak boleh membiarkan nama `webapps2`?"
+    Aplikasi Khanza di komputer petugas membaca jalur folder dari `database.xml`, bukan menebak nama folder di server. Jadi selama server memakai `webapps2` sementara `database.xml` masih berisi `webapps`, halaman web yang dipanggil tidak akan ketemu. Dengan mengembalikan nama folder ke `webapps`, pengaturan lama tetap berlaku tanpa harus enkripsi ulang `database.xml` di setiap komputer.
 
 ## Cara Rollback Instan (Jika Ada Error Setelah Ditukar)
 
 Jika setelah dites lewat browser atau aplikasi Khanza ada fitur web yang bermasalah, kembalikan ke folder produksi semula dalam hitungan detik:
 
 ```bash
-sudo mv /var/www/html/webapps /var/www/html/webapps2_gagal
-sudo mv /var/www/backup_simrs/webapps_lama_sebelum_swap /var/www/html/webapps
+sudo mv /var/www/html/webapps /var/www/html/webapps_gagal
+sudo mv /var/www/html/webapps3 /var/www/html/webapps
 ```
 
 ## Komponen Penting Setelah Proses Selesai
