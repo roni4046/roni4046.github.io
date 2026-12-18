@@ -9,13 +9,14 @@ Komputer client menjalankan aplikasi desktop Khanza untuk input data harian.
 
 Pada repositori resmi terbaru `mas-elkhanza/SIMRS-Khanza`, konfigurasi kompilasi (`nbproject/project.properties`) sudah menggunakan target **Java 25** (`javac.source=25` dan `javac.target=25`).
 
-* Unduh dan pasang **JDK 25** (misalnya Oracle JDK 25 atau OpenJDK 25).
+* Unduh **JDK 25** dari [halaman unduhan Bell-Soft Java 25](https://bell-sw.com/pages/downloads/?version=java-25&vtabs=true), pilih installer untuk Windows (misalnya BellSoft Liberica JDK 25), lalu jalankan file instalasinya. Boleh juga memakai Oracle JDK 25 atau OpenJDK 25 selama versinya 25.
 * Di Windows, atur *Environment Variables* (pengaturan jalur program sistem): buat variabel `JAVA_HOME` mengarah ke folder instalasi JDK 25, lalu tambahkan `%JAVA_HOME%\bin` ke variabel `Path`.
 * Cek di Command Prompt/Terminal dengan `java -version` untuk memastikan versi 25 sudah aktif. *(Catatan: jika Anda memakai paket rilis Khanza versi lama sebelum pembaruan terbaru, versinya mungkin masih memakai Java 8 atau 11; cocokkan dengan rilis yang Anda pakai).*
 
 ## 2. Siapkan Folder Aplikasi & Pendukung
 
-* Salin folder aplikasi Khanza (hasil build `.jar` beserta folder `lib`, `report`, `setting`, dan lainnya) ke komputer client.
+* Unduh **hasil build Khanza yang sudah jadi** dari [folder Google Drive](https://drive.google.com/drive/folders/0ByL--Jg6bdF7RG1NSlVTT2ZPODg). Kalau isinya arsip `.zip`, ekstrak dulu; kalau berupa folder, unduh lalu salin ke komputer client. Pastikan hasil build sesuai dengan versi yang dipakai server.
+* Salin folder aplikasi Khanza (hasil build `.jar` beserta folder `lib`, `report`, `setting`, dan lainnya) ke komputer client, misalnya ke `C:\Khanza\`.
 * Pastikan font **Tahoma** terpasang agar tata letak formulir tidak berantakan, dan pasang driver printer (kasir/label/dokumen) sesuai meja layanan.
 
 ## 3. Atur Koneksi Server di `setting/database.xml`
