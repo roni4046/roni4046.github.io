@@ -66,6 +66,7 @@ nav:
       - Contoh isian kasus: pemecahan-masalah/contoh-kasus.md
   - Tutorial Lanjutan:
       - Update database SIMRS Khanza: tutorial/update-database.md
+      - Update folder webapps SIMRS Khanza: tutorial/update-webapps.md
   - Checklist:
       - Checklist harian: checklist/harian.md
       - Checklist backup: checklist/backup.md

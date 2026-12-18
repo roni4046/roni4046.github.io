@@ -15,6 +15,7 @@ Catatan kerja dan tutorial pemecahan masalah untuk tim IT Support yang mendampin
 | Mau mencari kasus yang pernah terjadi | [Daftar kasus](pemecahan-masalah/index.md) |
 | Mau menambah catatan baru | [Template kasus](pemecahan-masalah/template-kasus.md) |
 | Mau update database ke versi baru | [Tutorial update database](tutorial/update-database.md) |
+| Mau update folder webapps | [Tutorial update webapps](tutorial/update-webapps.md) |
 | Mau cek rutin harian | [Checklist harian](checklist/harian.md) |
 
 ## Cara kerja singkat
