@@ -21,9 +21,28 @@ Pada repositori resmi terbaru `mas-elkhanza/SIMRS-Khanza`, konfigurasi kompilasi
 
 ## 3. Atur Koneksi Server di `setting/database.xml`
 
-* File `setting/database.xml` menyimpan alamat `HOST` (IP Server Ubuntu), `DATABASE` (`sik`), `PORT` (`3306`), `USER`, `PAS` (kata sandi), serta `HOSTHYBRIDWEB` dan `PORTWEB` (`80`).
-* Isi di dalam file ini **dienkripsi** (diubah jadi kode acak seperti `5k7+C7EnUw9nUv2Nix+DBA==`), jadi jangan mengetik IP atau kata sandi secara polos.
-* Gunakan alat enkripsi teks bawaan paket Khanza (atau salin file `database.xml` dari satu client yang sudah berhasil dikonfigurasi), isi dengan IP Server Ubuntu dan akun database yang tadi dibuat di server, lalu tempel kode hasilnya ke `setting/database.xml`.
+File `setting/database.xml` ikut tersalin dari folder hasil unduhan di langkah 2 (ada di dalam folder `setting`). File ini menyimpan alamat `HOST` (IP Server Ubuntu), `DATABASE` (`sik`), `PORT` (`3306`), `USER`, `PAS` (kata sandi), serta `HOSTHYBRIDWEB` dan `PORTWEB` (`80`).
+
+Isi di dalam file ini **dienkripsi** (diubah jadi kode acak seperti `5k7+C7EnUw9nUv2Nix+DBA==`), jadi jangan mengetik IP atau kata sandi secara polos.
+
+### Enkripsi teks dengan KhanzaPengenkripsiTeks.jar
+
+1. Buka file `KhanzaPengenkripsiTeks.jar` dari folder aplikasi (klik dua kali). Pastikan Java dari langkah 1 sudah terpasang.
+2. Ketik nilai yang ingin disembunyikan di kolom **Teks**, misalnya alamat IP server `192.168.100.250`, lalu klik **Generate**.
+3. Salin kode yang muncul di kolom **Hasil Enkripsi**, misalnya `MU5E9tvF9rbPdLkAbs+BBQ==`.
+
+![Jendela Khanza Pengenkripsi Teks](images/khanza-pengenkripsi-teks.png)
+
+### Isi file `database.xml`
+
+1. Buka `setting/database.xml` dengan editor teks, misalnya Notepad.
+2. Tempel hasil enkripsi ke dalam `entry key` yang bersesuaian, seperti `HOST`, `PORT`, `USER`, `PAS`, `HOSTHYBRIDWEB`, dan `USERHYBRIDWEB`.
+3. Simpan, lalu pastikan file tetap berada di folder `setting`.
+
+![Contoh isi file database.xml](images/database-xml.png)
+
+!!! warning "Gambar di atas hanya contoh"
+    IP, nama pengguna, dan hasil enkripsi pada kedua gambar itu ilustrasi. Jangan memakai nilai tersebut di rumah sakit, dan jangan memasukkan kata sandi atau IP asli ke situs publik ini.
 
 ## 4. Uji Jaringan & Jalankan Aplikasi
 
