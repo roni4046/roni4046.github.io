@@ -20,6 +20,8 @@ jobs:
     steps:
       - name: Ambil source
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Siapkan Python
         uses: actions/setup-python@v5
