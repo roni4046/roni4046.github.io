@@ -1,7 +1,7 @@
-"""Tambahkan cap waktu 'Terakhir diedit' ke bawah setiap halaman.
+"""Tambahkan cap waktu 'Last Updated' ke bawah setiap halaman.
 
 Waktu diambil dari commit Git terakhir yang menyentuh file tersebut,
-lalu ditampilkan dalam zona waktu Asia/Jakarta dengan nama bulan Indonesia.
+lalu ditampilkan dalam zona waktu Asia/Jakarta (WIB).
 """
 
 import subprocess
@@ -10,8 +10,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 BULAN = [
-    "Januari", "Februari", "Maret", "April", "Mei", "Juni",
-    "Juli", "Agustus", "September", "Oktober", "November", "Desember",
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
 ]
 
 
@@ -31,9 +31,9 @@ def on_page_markdown(markdown, page, config, files):
             return markdown
         waktu = datetime.fromisoformat(hasil).astimezone(ZoneInfo("Asia/Jakarta"))
         cap = (
-            f"{waktu.day} {BULAN[waktu.month - 1]} {waktu.year} "
-            f"{waktu.hour:02d} {waktu.minute:02d}"
+            f"{waktu.day} {BULAN[waktu.month - 1]} {waktu.year}, "
+            f"{waktu.hour:02d}:{waktu.minute:02d} WIB"
         )
-        return f"{markdown.rstrip()}\n\n---\n\n*Terakhir diedit : {cap}*\n"
+        return f"{markdown.rstrip()}\n\n---\n\n*Last Updated: {cap}*\n"
     except Exception:
         return markdown
