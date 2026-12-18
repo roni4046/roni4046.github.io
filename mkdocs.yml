@@ -64,6 +64,8 @@ nav:
       - Daftar kasus: pemecahan-masalah/index.md
       - Template catatan kasus: pemecahan-masalah/template-kasus.md
       - Contoh isian kasus: pemecahan-masalah/contoh-kasus.md
+  - Tutorial Lanjutan:
+      - Update database SIMRS Khanza: tutorial/update-database.md
   - Checklist:
       - Checklist harian: checklist/harian.md
       - Checklist backup: checklist/backup.md
