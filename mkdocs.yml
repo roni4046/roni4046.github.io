@@ -70,6 +70,7 @@ nav:
       - Update database SIMRS Khanza: tutorial/update-database.md
       - Update folder webapps SIMRS Khanza: tutorial/update-webapps.md
       - Build ulang dengan VS Code + Copilot: tutorial/rebuild-dengan-copilot.md
+      - Panduan lengkap database.xml & bridging: tutorial/database-xml.md
   - Checklist:
       - Checklist harian: checklist/harian.md
       - Checklist backup: checklist/backup.md
