@@ -23,7 +23,7 @@ Panduan instalasi scanner sidik jari, driver Windows, aplikasi, konfigurasi kone
 
 ### A. Driver scanner (Windows 64-bit)
 
-Colokkan alat fingerprint ke USB, lalu unduh dan pasang [Driver Win 64-bit (Google Drive)](https://drive.google.com/open?id=1UlPhv1Fxi4-BBSjCdmq4Sc47zBZ2rH5W).
+Colokkan alat fingerprint ke USB, lalu unduh dan pasang [Driver Finger 64Bit (.rar)](https://roni4046.github.io/downloads/Driver%20Finger%2064Bit.rar).
 
 !!! warning "Jangan pakai driver bawaan CD penjualan"
     Wajib memakai driver dari BPJS Kesehatan. Bila driver bawaan sudah terpasang, **uninstall** sampai tuntas, restart komputer, lalu pasang ulang paket driver di atas.
