@@ -57,6 +57,7 @@ nav:
       - Alur penanganan gangguan: panduan/alur-support.md
       - Format laporan masalah: panduan/standar-laporan.md
       - Enam menu JKN untuk antrean Mobile JKN: panduan/menu-jkn-mobile.md
+      - Panduan khusus Task ID Mobile JKN: panduan/task-id-mobile-jkn.md
   - Panduan Pemasangan:
       - Ringkasan & arsitektur: pemasangan/index.md
       - Sisi server (Ubuntu): pemasangan/server.md
