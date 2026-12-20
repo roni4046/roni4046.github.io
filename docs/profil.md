@@ -25,7 +25,7 @@ Lulusan S1 Teknik Informatika STMIK IKMI Cirebon dengan IPK 3,76/4,00 dan lulusa
 
 ### IT Staff, RSU Budi Asta | Cirebon | 2026 - Sekarang
 
-Bertanggung jawab atas dukungan teknis, pengembangan, dan stabilitas sistem informasi rumah sakit. Fokus utama ada pada SIMRS Khanza, integrasi bridging layanan kesehatan, serta infrastruktur yang menopangnya.
+Sebagai satu-satunya staf IT di RSU Budi Asta, menangani sendiri seluruh dukungan teknis, pengembangan, dan stabilitas sistem informasi rumah sakit. Fokus utama ada pada SIMRS Khanza, integrasi bridging layanan kesehatan, serta infrastruktur yang menopangnya.
 
 **Operasional SIMRS Khanza**
 
@@ -49,10 +49,10 @@ Bertanggung jawab atas dukungan teknis, pengembangan, dan stabilitas sistem info
 - Melengkapi data pendukung lainnya seperti `ServiceRequest`, `Composition`, `AllergyIntolerance`, `Immunization`, serta master data `Patient`, `Practitioner`, `Organization`, dan `Location`.
 - Memantau hasil pengiriman lewat ringkasan dan log transaksi FHIR di dashboard SATUSEHAT, lalu menindaklanjuti transaksi yang gagal atau tertolak.
 
-**Proyek dan pendampingan tim**
+**Proyek mandiri dan dokumentasi**
 
-- Membangun proyek web task ID otomatis dan monitoring SEP untuk membantu pekerjaan harian tim IT.
-- Menyusun dokumentasi teknis dan prosedur kerja agar langkah penanganan bisa diulang oleh rekan tim.
+- Membangun dan mengelola sendiri proyek web task ID otomatis serta monitoring SEP untuk mendukung pekerjaan harian di rumah sakit.
+- Menyusun dokumentasi teknis dan prosedur kerja sebagai catatan pribadi agar langkah penanganan tetap konsisten.
 
 Nama resource FHIR di atas mengikuti [katalog ReST API SATUSEHAT](https://satusehat.kemkes.go.id/platform/docs/id/playbook/).
 
