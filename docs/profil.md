@@ -1,10 +1,11 @@
 # Profil & CV Roni Saputra
 
-Ringkasan profil dan pengalaman kerja penulis dokumentasi ini. Kalimatnya disusun ulang dari file CV agar lebih mudah dibaca. Nomor telepon tidak ditampilkan di halaman publik ini.
+Ringkasan profil dan pengalaman kerja penulis dokumentasi ini. Kalimatnya disusun ulang dari file CV agar lebih mudah dibaca.
 
 ## Kontak
 
 - **Lokasi:** Cirebon, Jawa Barat
+- **WhatsApp:** [0838-4242-7984](https://wa.me/6283842427984)
 - **Email:** roni.ryuk@gmail.com
 - **LinkedIn:** [roni-saputra-cvitn](https://www.linkedin.com/in/roni-saputra-cvitn)
 
