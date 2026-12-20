@@ -22,7 +22,7 @@ Panduan teknis instalasi dan konfigurasi biometrik wajah **FRISTA** bagi FKRTL /
 
 ## 2. Unduhan & pemasangan aplikasi
 
-Unduh dan ekstrak [frista_v3.0.2.zip](https://bpjskesehatano365-my.sharepoint.com/:u:/g/personal/herdiyanto_setiyawan_bpjs-kesehatan_go_id/IQCKAho9u3iSTYOL1y5c32MsAcKWkYDRw7K0u20Xv6eBBvs?e=sxnHn5) (versi 12 September 2024).
+Unduh dan ekstrak [frista_v3.0.2.zip](https://github.com/roni4046/roni4046.github.io/releases/download/frista-v3.0.2/Frista_v_3_0_2.zip) (versi 12 September 2024).
 
 **Catatan v3.0.2:** kolom pencarian NIK / Nokaps tidak bisa diedit setelah verifikasi wajah.
 
