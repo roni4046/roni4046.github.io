@@ -22,6 +22,40 @@ Catatan kerja dan tutorial pemecahan masalah untuk tim IT Support yang mendampin
 | Mau urus akses & validasi BPJS | [Akses dev & Trustmark](informasi/akses-server-development.md), [Akun Trustmark](informasi/pendaftaran-akun-trustmark.md), [FRISTA](informasi/frista.md), [Fingerprint](informasi/fingerprint.md), [Pakta integritas](informasi/pakta-integritas.md) |
 | Mau cek rutin harian | [Checklist harian](checklist/harian.md) |
 
+## Membuat SEP: pilih sesuai kasus
+
+Sepuluh kasus SEP dibedakan dari tiga hal: **asal rujukan** (faskes 1 atau faskes 2), **jenis pelayanan** (rawat inap atau rawat jalan), dan **tujuan kunjungan** (normal, kontrol, atau prosedur). Tiap halaman memuat tangkapan layar asli beserta anotasi panah dari sumber.
+
+| Kasus | Alasan memilih | Buka |
+|---|---|---|
+| Rawat inap asal IGD | Pasien dirawat, rujukan dari IGD | [SEP ranap asal IGD](sep/sep-ranap-asal-igd.md) |
+| Rawat inap asal poli | Pasien dirawat, rujukan dari poli | [SEP ranap asal poli](sep/sep-ranap-asal-poli.md) |
+| Ralan IGD | Pasien pulang setelah pelayanan gawat darurat | [SEP ralan IGD](sep/sep-ralan-igd.md) |
+| Ralan post ranap | Kontrol setelah pasien pulang dari bangsal | [SEP ralan post ranap](sep/sep-ralan-post-ranap.md) |
+| Rujukan PPK 1 | Rujukan dari puskesmas/klinik | [SEP ralan PPK 1](sep/sep-ralan-rujukan-ppk1.md) |
+| Internal rehab medik | Rujukan ke poli Rehabilitasi Medik | [SEP rehab medik](sep/sep-ralan-internal-rehab-medik.md) |
+| Ralan kontrol | Ada SKDP/SKOP kontrol | [SEP ralan kontrol](sep/sep-ralan-kontrol.md) |
+| Kontrol HD | HD rutin dari faskes pertama | [SEP kontrol HD](sep/sep-kontrol-hd.md) |
+| Rujukan faskes 2 | Rujukan dari rumah sakit lain | [SEP ralan faskes 2](sep/sep-ralan-faskes-2.md) |
+| Ralan HD faskes 2 | HD rutin dengan rujukan dari RS lain | [SEP ralan HD faskes 2](sep/sep-ralan-hd-faskes-2.md) |
+
+```mermaid
+flowchart TD
+    A[Pasien datang] --> B{Dirawat?}
+    B -- Ya --> C{Dari mana?}
+    C -- IGD --> D[SEP ranap asal IGD]
+    C -- Poli --> E[SEP ranap asal poli]
+    B -- Tidak --> F{Asal rujukan?}
+    F -- Faskes 1 --> G{Kontrol atau HD?}
+    G -- Kontrol --> H[SEP ralan kontrol]
+    G -- HD --> I[SEP kontrol HD]
+    G -- Rehab medik --> J[SEP rehab medik]
+    G -- Rujukan biasa --> K[SEP ralan PPK 1]
+    F -- Faskes 2 --> L{Kontrol HD?}
+    L -- Ya --> M[SEP ralan HD faskes 2]
+    L -- Tidak --> N[SEP ralan faskes 2]
+```
+
 ## Cara kerja singkat
 
 ```mermaid

@@ -65,6 +65,17 @@ nav:
       - Update folder webapps SIMRS Khanza: tutorial/update-webapps.md
       - Build ulang dengan VS Code + Copilot: tutorial/rebuild-dengan-copilot.md
       - Panduan lengkap database.xml & bridging: tutorial/database-xml.md
+  - Panduan SEP (10 kasus):
+      - SEP rawat inap asal IGD: sep/sep-ranap-asal-igd.md
+      - SEP rawat inap asal poli: sep/sep-ranap-asal-poli.md
+      - SEP ralan IGD: sep/sep-ralan-igd.md
+      - SEP ralan post ranap: sep/sep-ralan-post-ranap.md
+      - SEP ralan rujukan PPK 1: sep/sep-ralan-rujukan-ppk1.md
+      - SEP ralan internal rehab medik: sep/sep-ralan-internal-rehab-medik.md
+      - SEP ralan kontrol: sep/sep-ralan-kontrol.md
+      - SEP kontrol HD: sep/sep-kontrol-hd.md
+      - SEP ralan rujukan faskes 2: sep/sep-ralan-faskes-2.md
+      - SEP ralan HD faskes 2: sep/sep-ralan-hd-faskes-2.md
   - Informasi BPJS (RADAR TIREG 7):
       - Akses server development & Trustmark: informasi/akses-server-development.md
       - Pendaftaran akun Trustmark: informasi/pendaftaran-akun-trustmark.md
