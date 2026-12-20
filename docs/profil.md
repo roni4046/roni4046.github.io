@@ -25,7 +25,36 @@ Lulusan S1 Teknik Informatika STMIK IKMI Cirebon dengan IPK 3,76/4,00 dan lulusa
 
 ### IT Staff, RSU Budi Asta | Cirebon | 2026 - Sekarang
 
-Menangani dukungan teknis SIMRS Khanza di rumah sakit, mulai dari instalasi ulang, pemasangan, dan build ulang aplikasi hingga penanganan SEP, sidik jari BPJS, dan Mobile JKN. Mengelola server Ubuntu dan MariaDB, pembaruan database SQL, serta pengembangan proyek web task ID otomatis, pembaruan Aplicare, dan monitoring SEP. Juga menangani konfigurasi MikroTik, pemantauan dan troubleshooting jaringan, serta VPS.
+Bertanggung jawab atas dukungan teknis, pengembangan, dan stabilitas sistem informasi rumah sakit. Fokus utama ada pada SIMRS Khanza, integrasi bridging layanan kesehatan, serta infrastruktur yang menopangnya.
+
+**Operasional SIMRS Khanza**
+
+- Melaksanakan instalasi ulang, pemasangan, dan build ulang SIMRS Khanza di lingkungan produksi maupun pengujian.
+- Menangani penerbitan SEP, verifikasi sidik jari BPJS, dan layanan Mobile JKN yang terhubung ke SIMRS.
+- Melakukan pembaruan aplikasi dan web service pendukung, termasuk Aplicare dan pembaruan database SQL.
+- Mendampingi petugas saat kendala teknis muncul, mulai dari diagnosis hingga aplikasi kembali normal.
+
+**Server, database, dan infrastruktur**
+
+- Mengelola server Ubuntu dan MariaDB, termasuk pembaruan, pencadangan, dan pemantauan kondisi sistem.
+- Menangani konfigurasi MikroTik, pemantauan lalu lintas jaringan, troubleshooting koneksi, dan pengelolaan VPS.
+- Memastikan layanan yang bergantung pada server dan jaringan tetap tersedia selama jam pelayanan.
+
+**Integrasi dan bridging RME SATUSEHAT**
+
+- Membangun proyek serta mekanisme pemantauan bridging RME SATUSEHAT berbasis standar HL7 FHIR, dari penyiapan koneksi hingga pemeriksaan transaksi harian.
+- Memetakan dan mengirim data kunjungan pasien (`Encounter`), kondisi atau diagnosis (`Condition`), dan tindakan (`Procedure`).
+- Menyiapkan data farmasi (`Medication`, `MedicationRequest`, `MedicationDispense`) serta data laboratorium (`Observation`, `Specimen`, `DiagnosticReport`) dengan terminologi LOINC.
+- Menyiapkan data radiologi (`ImagingStudy` dan `DiagnosticReport`) beserta terminologi pemeriksaan radiologi yang terkait.
+- Melengkapi data pendukung lainnya seperti `ServiceRequest`, `Composition`, `AllergyIntolerance`, `Immunization`, serta master data `Patient`, `Practitioner`, `Organization`, dan `Location`.
+- Memantau hasil pengiriman lewat ringkasan dan log transaksi FHIR di dashboard SATUSEHAT, lalu menindaklanjuti transaksi yang gagal atau tertolak.
+
+**Proyek dan pendampingan tim**
+
+- Membangun proyek web task ID otomatis dan monitoring SEP untuk membantu pekerjaan harian tim IT.
+- Menyusun dokumentasi teknis dan prosedur kerja agar langkah penanganan bisa diulang oleh rekan tim.
+
+Nama resource FHIR di atas mengikuti [katalog ReST API SATUSEHAT](https://satusehat.kemkes.go.id/platform/docs/id/playbook/).
 
 ### Owner / Pengelola, Airnet | Cirebon | 2023 - 2026
 
