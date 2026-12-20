@@ -1,4 +1,4 @@
-site_name: Docs IT Support SIMRS Khanza
+site_name: Docs IT SIMRS Khanza
 site_description: Dokumentasi kerja dan catatan pemecahan masalah IT Support SIMRS Khanza
 site_author: roni4046
 repo_url: https://github.com/roni4046/roni4046.github.io
@@ -51,6 +51,7 @@ markdown_extensions:
 
 nav:
   - Beranda: index.md
+  - Profil & CV: profil.md
   - Panduan Kerja:
       - Cara pakai dokumentasi ini: panduan/cara-pakai.md
       - Alur penanganan gangguan: panduan/alur-support.md

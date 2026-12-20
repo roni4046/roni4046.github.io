@@ -1,4 +1,4 @@
-# Docs IT Support SIMRS Khanza
+# Docs IT SIMRS Khanza
 
 Catatan kerja dan tutorial pemecahan masalah untuk tim IT Support yang mendampingi SIMRS Khanza. Isi halaman ini ditulis oleh orang yang menjalankan sistem di lapangan, bukan oleh vendor, jadi fokusnya pada hal yang benar-benar dibutuhkan saat ada gangguan.
 
@@ -9,6 +9,7 @@ Catatan kerja dan tutorial pemecahan masalah untuk tim IT Support yang mendampin
 
 | Kebutuhan | Buka |
 |---|---|
+| Lihat profil & CV penulis | [Profil Roni Saputra](profil.md) |
 | Pasang SIMRS Khanza dari awal | [Panduan pemasangan](pemasangan/index.md) |
 | Baru pakai dokumentasi ini | [Cara pakai](panduan/cara-pakai.md) |
 | Ada gangguan sekarang | [Alur penanganan](panduan/alur-support.md) dan [format laporan](panduan/standar-laporan.md) |

@@ -1,4 +1,4 @@
-# Docs IT Support SIMRS Khanza
+# Docs IT SIMRS Khanza
 
 Situs dokumentasi statis untuk catatan kerja dan tutorial pemecahan masalah SIMRS Khanza. Dibangun dengan MkDocs Material dan diterbitkan otomatis ke GitHub Pages.
 
