@@ -5,7 +5,7 @@ Ringkasan profil dan pengalaman kerja penulis dokumentasi ini. Kalimatnya disusu
 ## Kontak
 
 - **Lokasi:** Cirebon, Jawa Barat
-- **WhatsApp:** [0838-4242-7984](https://wa.me/6283842427984)
+- **Telegram:** [@Roni_RSU_BudiAsta_3274100](https://t.me/Roni_RSU_BudiAsta_3274100)
 - **Email:** roni.ryuk@gmail.com
 - **LinkedIn:** [roni-saputra-cvitn](https://www.linkedin.com/in/roni-saputra-cvitn)
 
