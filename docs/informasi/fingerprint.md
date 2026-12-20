@@ -32,7 +32,7 @@ Tutorial langkah demi langkah: [video panduan instalasi driver & aplikasi](https
 
 ### B. Paket aplikasi
 
-Unduh dan pasang [Aplikasi Sidik Jari BPJS Kesehatan v2.2 (.msi)](https://roni4046.github.io/downloads/Aplikasi%20Sidik%20Jari%20BPJS%20Kesehatan%202.2.msi). File ini disimpan langsung di folder `downloads/` repositori dokumentasi, jadi tautannya bukan lagi Google Drive.
+Unduh dan pasang [Aplikasi Sidik Jari BPJS Kesehatan v2.2 (.msi)](https://roni4046.github.io/downloads/Aplikasi%20Sidik%20Jari%20BPJS%20Kesehatan%202.2.msi).
 
 ## 3. Konfigurasi awal & login
 
