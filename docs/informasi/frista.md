@@ -17,7 +17,7 @@ Panduan teknis instalasi dan konfigurasi biometrik wajah **FRISTA** bagi FKRTL /
 
 ### B. Spesifikasi minimal PC
 
-- **Sistem operasi:** Windows 11 64-bit.
+- **Sistem operasi:** Windows 10.
 - **RAM:** minimal 4 GB.
 
 ## 2. Unduhan & pemasangan aplikasi
