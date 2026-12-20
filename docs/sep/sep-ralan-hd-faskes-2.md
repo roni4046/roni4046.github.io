@@ -59,8 +59,4 @@ Buat SEP ralan hemodialisa untuk pasien yang dirujuk dari rumah sakit lain. Gabu
 - [ ] Tujuan kunjungan `0. Normal`
 - [ ] Assemen Pelayanan sudah dipilih (1 atau 2)
 
-## Batas bukti
-
-Nilai dan anotasi berasal dari tangkapan layar yang Anda kirim. Perbedaan perlakuan antara SEP kontrol HD faskes 1 dan SEP ralan HD faskes 2 disimpulkan dari dua gambar tersebut; cocokkan dengan ketentuan bridging BPJS yang berlaku di rumah sakit Anda.
-
 Terkait: [SEP kontrol HD](sep-kontrol-hd.md) dan [SEP ralan faskes 2](sep-ralan-faskes-2.md).

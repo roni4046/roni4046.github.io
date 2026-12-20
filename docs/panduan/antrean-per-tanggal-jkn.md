@@ -83,8 +83,4 @@ Bedanya penting. Data lokal bisa saja sudah berubah tetapi pengiriman ke BPJS ga
 - [ ] Status sudah dilayani, belum dilayani, dan batal dibaca dari server BPJS
 - [ ] Tidak ada NIK, Noka, atau nomor HP yang disalin ke catatan publik
 
-## Batas bukti
-
-Keterangan fungsi menu, alasan pasien tanpa HP memakai Bridging Antrean, dan aturan status dari server BPJS berasal dari penjelasan yang Anda berikan. Kolom layar, angka panel, dan endpoint pada jendela `cmd.exe` berasal dari gambar yang Anda kirim. Rincian `BPJSAntreanPerTanggal.java`, endpoint `GET /antrean/pendaftaran/tanggal/{tgl}`, tabel `bridging_sep`, dan tombol **Cek Kode Booking** berasal dari teks sumber pada percakapan sebelumnya, bukan dari pemeriksaan kode di instalasi.
-
 Terkait: [Panduan khusus Task ID Mobile JKN](task-id-mobile-jkn.md), [Referensi pendaftaran Mobile JKN](referensi-pendaftaran-jkn.md), dan [Enam menu JKN](menu-jkn-mobile.md#2-antrean-per-tanggal-mobile-jkn).

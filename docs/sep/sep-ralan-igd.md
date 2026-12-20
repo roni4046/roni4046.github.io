@@ -58,8 +58,4 @@ Buat SEP ralan untuk pasien yang pulang setelah dirawat di IGD. Ciri khasnya: **
 - [ ] Tujuan kunjungan `0. Normal`
 - [ ] DPJP sesuai dokter yang menangani di IGD
 
-## Batas bukti
-
-Nilai dan anotasi berasal dari tangkapan layar yang Anda kirim. Cocokkan lagi dengan versi SIMRS Khanza di instalasi Anda.
-
 Terkait: [SEP rawat inap asal IGD](sep-ranap-asal-igd.md) dan [SEP ralan faskes 2](sep-ralan-faskes-2.md).

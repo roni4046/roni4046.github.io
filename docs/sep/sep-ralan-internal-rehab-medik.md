@@ -58,8 +58,4 @@ Buat SEP ralan untuk pasien yang dirujuk internal ke Rehabilitasi Medik. Ciri kh
 - [ ] Jns Pelayanan = `2. Rawat Jalan`
 - [ ] Tujuan kunjungan `0. Normal`
 
-## Batas bukti
-
-Nilai dan catatan PILIH 1 ATAU 2 berasal dari anotasi pada tangkapan layar Anda. Makna lengkap tiap angka Assemen Pelayanan mengikuti ketentuan BPJS Kesehatan yang berlaku; panduan ini tidak menggantikan referensi resmi tersebut.
-
 Terkait: [SEP ralan rujukan PPK 1](sep-ralan-rujukan-ppk1.md) dan [SEP kontrol HD](sep-kontrol-hd.md).

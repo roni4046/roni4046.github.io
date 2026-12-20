@@ -56,8 +56,4 @@ Buat SEP ralan untuk pasien yang dirujuk dari rumah sakit lain (faskes 2). Ciri 
 - [ ] Jns Pelayanan = `2. Rawat Jalan`
 - [ ] Tujuan kunjungan `0. Normal`
 
-## Batas bukti
-
-Nilai dan anotasi berasal dari tangkapan layar yang Anda kirim. Kode RS pada contoh khusus untuk kasus tersebut; gunakan kode RS pengirim yang sesuai di kasus Anda.
-
 Terkait: [SEP ralan HD faskes 2](sep-ralan-hd-faskes-2.md) dan [SEP ralan rujukan PPK 1](sep-ralan-rujukan-ppk1.md).

@@ -56,8 +56,4 @@ Buat SEP rawat inap saat pasien datang lewat poli, lalu masuk bangsal. Sama sepe
 - [ ] DPJP sesuai dokter bangsal
 - [ ] Tujuan kunjungan `0. Normal`
 
-## Batas bukti
-
-Nilai pada tabel dan anotasi gambar berasal dari tangkapan layar yang Anda kirim. Penamaan menu dapat berbeda antarversi SIMRS Khanza.
-
 Terkait: [SEP rawat inap asal IGD](sep-ranap-asal-igd.md) dan [SEP ralan post ranap](sep-ralan-post-ranap.md).

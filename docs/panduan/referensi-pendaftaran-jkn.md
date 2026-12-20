@@ -85,8 +85,4 @@ Perlu dibedakan: **Belum** membatalkan status check-in, sedangkan **Batal** memb
 - [ ] Riwayat bisa ditemukan lewat kata kunci bila ada komplain
 - [ ] Tidak ada data pribadi yang disalin ke catatan publik
 
-## Batas bukti
-
-Fungsi dan kalimat pada bagian awal saya susun ulang dari keterangan yang Anda berikan. Nama kolom, nilai status, tombol, dan rentang tanggal berasal dari gambar yang Anda kirim. Rincian `MobileJKNReferensiPendaftaran.java`, tabel `referensi_mobilejkn_bpjs`, dan kolom `No.Booking` berasal dari teks sumber pada percakapan sebelumnya, bukan dari pemeriksaan kode di instalasi. Pencarian web tidak tersedia pada sesi ini, jadi saya tidak menambahkan aturan dari sumber luar yang belum saya verifikasi.
-
 Terkait: [Enam menu JKN di SIMRS Khanza](menu-jkn-mobile.md), [Panduan khusus Task ID Mobile JKN](task-id-mobile-jkn.md), dan [panduan database.xml & bridging](../tutorial/database-xml.md).

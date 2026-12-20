@@ -104,8 +104,4 @@ Pada gambar, sebagian besar baris berstatus `Selesai dilayani` dan dua baris ber
 - [ ] Tidak ada baris yang dihapus hanya karena statusnya `Belum`
 - [ ] Tidak ada data pasien yang disalin ke catatan publik
 
-## Batas bukti
-
-Fungsi menu, alur dua jalur pembatalan, Task 99, penjelasan `Sudah`/`Belum`, dan aturan cek ulang di menu Antrean Per Tanggal berasal dari materi yang Anda berikan. Kolom layar dan nilai pada kedua gambar berasal dari tangkapan layar Anda. Saya belum memeriksa source code di instalasi RSU Budi Asta, jadi cocokkan kembali dengan versi SIMRS Khanza yang dipakai sebelum menjadikannya rujukan teknis.
-
 Terkait: [Referensi pendaftaran Mobile JKN](referensi-pendaftaran-jkn.md), [Antrean per tanggal Mobile JKN](antrean-per-tanggal-jkn.md), dan [Panduan khusus Task ID 1-7](task-id-mobile-jkn.md).

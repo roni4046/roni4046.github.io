@@ -60,8 +60,4 @@ Buat SEP kontrol untuk pasien hemodialisa. Ini bukan kontrol biasa: **Tujuan kun
 - [ ] Flag Prosedur = `1. Prosedur dan Terapi Berkelanjutan`
 - [ ] Penunjang = `12. HEMODIALISA`
 
-## Batas bukti
-
-Nilai dan anotasi berasal dari tangkapan layar yang Anda kirim. Kode penunjang dan flag prosedur mengikuti daftar pada layar; cocokkan dengan versi SIMRS Khanza dan ketentuan BPJS di instalasi Anda.
-
 Terkait: [SEP ralan HD faskes 2](sep-ralan-hd-faskes-2.md) dan [SEP ralan kontrol](sep-ralan-kontrol.md).

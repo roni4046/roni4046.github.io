@@ -107,8 +107,4 @@ Menu ini menampilkan NIK, No.Kartu, No.HP, dan No.RM. Saya batasi hanya untuk pe
 - [ ] Waktu RS dan Waktu BPJS tidak jauh berbeda
 - [ ] Tidak ada NIK atau nomor kartu yang disalin ke catatan publik
 
-## Batas bukti
-
-Aturan Task ID 1 sampai 7, alur pasien baru/lama, dan pemetaan proses Khanza berasal dari teks yang Anda berikan, dengan sumber dokumentasi alur WS Antrean BPJS. Tampilan layar dan endpoint `getlisttask` berasal dari gambar yang Anda kirim. Saya belum memeriksa kode implementasi di instalasi RSU Budi Asta, jadi cocokkan lagi dengan versi SIMRS Khanza yang dipakai sebelum menjadikannya rujukan teknis.
-
 Terkait: [Enam menu JKN di SIMRS Khanza](menu-jkn-mobile.md) dan [Antrean Per Tanggal Mobile JKN](menu-jkn-mobile.md#2-antrean-per-tanggal-mobile-jkn).

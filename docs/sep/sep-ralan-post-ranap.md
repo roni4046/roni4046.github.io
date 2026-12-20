@@ -56,8 +56,4 @@ Buat SEP ralan untuk pasien yang baru selesai rawat inap dan kontrol ke poli. Ci
 - [ ] Tujuan kunjungan `0. Normal`
 - [ ] DPJP sesuai dokter yang menangani
 
-## Batas bukti
-
-Nilai dan anotasi berasal dari tangkapan layar yang Anda kirim. Penamaan kolom bisa sedikit beda antarversi SIMRS Khanza.
-
 Terkait: [SEP ralan kontrol](sep-ralan-kontrol.md) dan [SEP rawat inap asal poli](sep-ranap-asal-poli.md).

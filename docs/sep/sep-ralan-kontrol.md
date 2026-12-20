@@ -58,8 +58,4 @@ Buat SEP untuk kunjungan kontrol. Ciri khasnya ada tiga yang harus konsisten: **
 - [ ] Jns Pelayanan = `2. Rawat Jalan`
 - [ ] Poli Tujuan sesuai poli kontrol
 
-## Batas bukti
-
-Nilai dan anotasi berasal dari tangkapan layar yang Anda kirim. Istilah SKOP dan SKDP mengikuti penamaan di sumber; cocokkan dengan surat kontrol pasien.
-
 Terkait: [SEP ralan post ranap](sep-ralan-post-ranap.md) dan [SEP kontrol HD](sep-kontrol-hd.md).

@@ -56,8 +56,4 @@ Buat SEP ralan untuk pasien yang datang dengan rujukan dari faskes pertama (pusk
 - [ ] Poli Tujuan sesuai rujukan
 - [ ] Jns Pelayanan = `2. Rawat Jalan`
 
-## Batas bukti
-
-Nilai dan anotasi berasal dari tangkapan layar yang Anda kirim. Kode faskes pada contoh spesifik untuk kasus tersebut; cari kode faskes yang sesuai di instalasi Anda.
-
 Terkait: [SEP ralan internal rehab medik](sep-ralan-internal-rehab-medik.md) dan [SEP ralan faskes 2](sep-ralan-faskes-2.md).

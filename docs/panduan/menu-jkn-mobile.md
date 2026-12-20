@@ -98,8 +98,4 @@ Selama RSU Budi Asta tidak mengonfigurasi kredensial FKTP, kedua menu ini wajar 
 - [ ] Batal Pendaftaran: semua pembatalan punya `Status Kirim` sukses
 - [ ] `URLAPIMOBILEJKN` di `database.xml` memakai endpoint produksi
 
-## Batas bukti
-
-Nama menu dan tampilan layar berasal dari gambar yang Anda kirim. Nama kelas, nama tabel, dan endpoint pada bagian "Detail teknis" berasal dari teks sumber yang Anda tempel; saya belum membuka `src/bridging/*.java` di instalasi Anda untuk memverifikasinya. Cocokkan dulu dengan versi SIMRS Khanza yang dipakai RSU Budi Asta sebelum menjadikannya rujukan teknis.
-
 Terkait: [Panduan database.xml & bridging](../tutorial/database-xml.md) dan [SEP ralan rujukan PPK 1](../sep/sep-ralan-rujukan-ppk1.md).
