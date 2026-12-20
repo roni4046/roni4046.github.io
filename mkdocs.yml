@@ -59,6 +59,7 @@ nav:
       - Enam menu JKN untuk antrean Mobile JKN: panduan/menu-jkn-mobile.md
       - Panduan khusus Task ID Mobile JKN: panduan/task-id-mobile-jkn.md
       - Referensi pendaftaran Mobile JKN: panduan/referensi-pendaftaran-jkn.md
+      - Antrean per tanggal Mobile JKN: panduan/antrean-per-tanggal-jkn.md
   - Panduan Pemasangan:
       - Ringkasan & arsitektur: pemasangan/index.md
       - Sisi server (Ubuntu): pemasangan/server.md
