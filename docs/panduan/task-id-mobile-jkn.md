@@ -77,7 +77,7 @@ Pada gambar juga terlihat jendela `cmd.exe` yang memperlihatkan permintaan ke `h
 
 ## Pemeriksaan yang saya lakukan
 
-1. Buka **Bridging > Task ID Mobile JKN** dan tentukan rentang **Tanggal** yang mau diperiksa.
+1. Ketik `jkn` di kolom **Tampilkan Menu** pada Menu Utama SIMRS Khanza. Dari enam ikon yang muncul, klik **Task ID Mobile JKN**, lalu tentukan rentang **Tanggal** yang mau diperiksa.
 2. Cari pasien lewat **Key Word** bila sedang menang satu kasus.
 3. Lihat urutan **Task ID**. Pasien baru harus 1,2,3,4,5 dan lanjut 6,7 bila ada resep. Pasien lama mulai di 3.
 4. Cocokkan **Waktu RS** dengan **Waktu** di server BPJS. Selisih kecil wajar, selisih besar perlu ditelusuri.

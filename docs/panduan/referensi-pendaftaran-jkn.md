@@ -57,7 +57,7 @@ Perlu dibedakan: **Belum** membatalkan status check-in, sedangkan **Batal** memb
 
 ## Langkah kerja saya
 
-1. Buka **Bridging > Referensi Pendaftaran Mobile JKN**.
+1. Ketik `jkn` di kolom **Tampilkan Menu** pada Menu Utama SIMRS Khanza. Dari enam ikon yang muncul, klik **Referensi Pendaftaran Mobile JKN**.
 2. Tentukan rentang **Tanggal** sesuai hari yang mau diperiksa.
 3. Isi **Key Word** bila mencari satu pasien. Kosongkan bila mau melihat seluruh daftar.
 4. Cari baris pasien dan cek **Jenis Kunjungan**, **Dokter**, **Jam Praktek**, dan **Nomor Referensi**.
