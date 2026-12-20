@@ -5,7 +5,7 @@ Menu ini dipakai untuk memeriksa pasien yang sudah mengambil antrean lewat Mobil
 ![Layar Referensi Pendaftaran Mobile JKN di RSU Budi Asta](../images/referensi-pendaftaran-jkn.png)
 
 !!! note "Tentang foto ini"
-    Foto sengaja saya coret untuk menutup data pribadi pasien. Nilai yang tertutup tidak saya tuliskan ulang di halaman ini, dan tidak saya jadikan contoh.
+    Foto ini sudah saya sensor dengan menutup kolom data pribadi pasien. Nilai yang tertutup tidak saya tuliskan ulang di halaman ini, dan tidak saya jadikan contoh.
 
 ## Fungsi menu ini
 
