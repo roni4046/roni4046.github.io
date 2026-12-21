@@ -33,29 +33,29 @@ Singkatnya, tujuh indikator sudah penuh dan satu yang masih kurang adalah **Reka
 
 ## Tren skor pada grafik
 
-Grafik di bagian atas menampilkan satu batang per periode. Label bulan di sumbu X terpotong, jadi saya menyebutnya B1 sampai B11 sesuai urutan tampil di layar.
+Grafik di bagian atas menampilkan satu batang per bulan, dari **Januari sampai November**. Angkanya sebagai berikut.
 
 ```chart
 type: bar
-title: Skor Indikator Kepatuhan RS Budi Asta (Label Bulan Terpotong)
+title: Skor Indikator Kepatuhan RS Budi Asta (Januari sampai November 2026)
 unit: poin
-batang,Skor
-B1,42.5
-B2,42.5
-B3,57.5
-B4,55
-B5,55
-B6,63.75
-B7,50
-B8,68.75
-B9,86.25
-B10,97.5
-B11,77.5
+bulan,Skor
+Januari,42.5
+Februari,42.5
+Maret,57.5
+April,55
+Mei,55
+Juni,63.75
+Juli,50
+Agustus,68.75
+September,86.25
+Oktober,97.5
+November,77.5
 ```
 
 Dari gambar, garis merah putus-putus `Target` ada di angka **75** dan hanya tiga batang terakhir yang melampaui garis itu.
 
-Menurut perhitungan saya, penjumlahan delapan kartu di bawahnya menghasilkan **97,5**, yang cocok dengan batang **B10**. Batang paling kanan (**B11**) turun 20 poin menjadi **77,5**. Selisihnya persis sebesar satu indikator berbobot 20%, misalnya Pengaduan atau Antrean MJKN. Karena label bulan terpotong, saya belum bisa memastikan apakah B11 adalah Desember 2026 yang data bulannya belum selesai ditarik. Ini perlu dicek langsung dengan mengarahkan kursor ke batang itu di dashboard.
+Menurut perhitungan saya, penjumlahan delapan kartu di bawahnya menghasilkan **97,5**, sama dengan angka batang **Oktober**. Batang **November** turun 20 poin menjadi **77,5**, selisihnya persis sebesar satu indikator berbobot 20%, misalnya Pengaduan atau Antrean MJKN. Filter di gambar menampilkan November 2026 sementara jumlah kartunya 97,5, jadi posisi batang 97,5 di grafik masih perlu dicek dengan mengarahkan kursor ke batang itu.
 
 ## Dari mana datanya
 
@@ -104,7 +104,7 @@ flowchart LR
 
 1. **Kejar 2,5 poin yang hilang dari RME.** Cek apakah `URLAPISMARTCLAIM` di `setting/database.xml` lokal RSU Budi Asta sudah aktif ke server produksi e-Rekam Medis BPJS. Lalu tanyakan ke PIC BPJS (Johan Azhari / DAC cabang) mengapa data masih `Okt 2026` dan keempat kolom SEP bernilai `0`.
 2. **Jaga batas aman MJKN.** Pantau rutin lewat menu **Antrean Per Tanggal Mobile JKN** dan tab `Antrean` di SIPATUH agar tidak jatuh di bawah `90%`.
-3. **Pastikan batang B11.** Buka filter **Desember 2026**, lalu arahkan kursor ke batang `77,5` untuk melihat indikator berbobot 20% mana yang belum terupdate.
+3. **Periksa batang November.** Arahkan kursor ke batang `77,5` di grafik, lalu cocokkan dengan angka delapan kartu pada filter **November 2026** untuk melihat indikator berbobot 20% mana yang belum terupdate.
 4. **Buka `Detail` dan `Ulasan`.** Periksa tombol `Detail` pada kartu 1 dan 2 serta tab `Laras` untuk melihat nama dokter yang disampling dan rincian waktu tunggu per poli.
 
 ## Checklist bulanan
