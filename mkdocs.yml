@@ -61,6 +61,7 @@ nav:
       - Referensi pendaftaran Mobile JKN: panduan/referensi-pendaftaran-jkn.md
       - Antrean per tanggal Mobile JKN: panduan/antrean-per-tanggal-jkn.md
       - Batal pendaftaran Mobile JKN: panduan/batal-pendaftaran-jkn.md
+      - Dashboard kepatuhan SIPATUH: panduan/sipatuh-kepatuhan.md
   - Panduan Pemasangan:
       - Ringkasan & arsitektur: pemasangan/index.md
       - Sisi server (Ubuntu): pemasangan/server.md

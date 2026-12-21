@@ -21,6 +21,7 @@ Catatan kerja dan tutorial pemecahan masalah untuk tim IT Support yang mendampin
 | Mau mengisi kunci bridging di `database.xml` | [Panduan database.xml & bridging](tutorial/database-xml.md) |
 | Mau urus akses & validasi BPJS | [Akses dev & Trustmark](informasi/akses-server-development.md), [Akun Trustmark](informasi/pendaftaran-akun-trustmark.md), [FRISTA](informasi/frista.md), [Fingerprint](informasi/fingerprint.md), [Pakta integritas](informasi/pakta-integritas.md) |
 | Mau pantau antrean Mobile JKN | [Enam menu JKN](panduan/menu-jkn-mobile.md), [aturan Task ID 1-7](panduan/task-id-mobile-jkn.md), [referensi pendaftaran](panduan/referensi-pendaftaran-jkn.md), [antrean per tanggal](panduan/antrean-per-tanggal-jkn.md), [batal pendaftaran](panduan/batal-pendaftaran-jkn.md) |
+| Mau cek delapan indikator kepatuhan RS | [Dashboard kepatuhan SIPATUH](panduan/sipatuh-kepatuhan.md) |
 | Mau cek rutin harian | [Checklist harian](checklist/harian.md) |
 
 ## Membuat SEP: pilih sesuai kasus
