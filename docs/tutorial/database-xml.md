@@ -103,12 +103,4 @@ Daripada menghafal ratusan tag, pakai pola ini lalu cek kembali ke tabel di atas
 - [ ] Nilai sensitif tidak ditempel ke chat, tiket, atau halaman dokumentasi publik ini.
 - [ ] Setiap perubahan diuji lewat menu terkait setelah aplikasi di-restart, bukan hanya disimpan.
 
-## 7. Sumber & batas bukti
-
-| Jenis | Keterangan |
-| :--- | :--- |
-| **Bukti dari Anda** | Teks sumber menyebut hasil pemeriksaan langsung terhadap `setting/database.xml` dan `src/fungsi/koneksiDB.java` di repositori `mas-elkhanza/SIMRS-Khanza`. Tabel di halaman ini mengikuti bukti tersebut apa adanya. |
-| **Prosedur eksternal** | Cara mengajukan ConsID/Secret Key (BPJS) dan Organization ID/Client ID (SATUSEHAT) berasal dari uraian yang Anda berikan, bukan dari pengecekan langsung ke portal penyedia hari ini. |
-| **Analisa & rekomendasi** | Ringkasan "aturan emas" di bagian 3 dan checklist di bagian 6 disusun dari pola pada tabel plus praktik keamanan kredensial. Cocokkan daftar tag dengan file `database.xml` di instalasi Anda sebelum dipakai, karena daftar bisa berubah antarversi. |
-
 Terkait: [pemasangan sisi client](../pemasangan/client.md), [update folder webapps](update-webapps.md), dan [tautan resmi](../referensi/tautan.md).

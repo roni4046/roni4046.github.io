@@ -56,7 +56,7 @@ Aksi yang tersedia:
 | **Batal** | Memindahkan baris ke log pembatalan |
 | **Cetak** | Cetak daftar ke HTML, WPS, Excel, CSV, atau Jasper |
 
-Saya beri hak akses menu ini hanya ke petugas pendaftaran dan rekam medis. Perubahan status di sini langsung berdampak ke data antrean BPJS.
+Saya beri hak akses menu ini hanya ke petugas pendaftaran dan rekam medis. Perubahan status di sini **hanya menulis database lokal**. Pengiriman ke BPJS dilakukan belakangan oleh service `KhanzaHMSServiceMobileJKN`, jadi cek `Status Kirim` dan status di menu Antrean Per Tanggal.
 
 ## 4. Batal Pendaftaran Mobile JKN
 
@@ -82,11 +82,11 @@ Selama RSU Budi Asta tidak mengonfigurasi kredensial FKTP, kedua menu ini wajar 
 | 3 | `MobileJKNReferensiPendaftaran.java` | `referensi_mobilejkn_bpjs` + `maping_poli_bpjs` / `dpjpvclaim` | RS, database lokal |
 | 4 | `MobileJKNPembatalanPendaftaran.java` | `referensi_mobilejkn_bpjs_batal` | RS, database lokal |
 | 5 | `MobileJKNFKTPReferensiPoli.java` | `GET /ref/poli/tanggal/{tgl}` | FKTP, `URLMOBILEJKNFKTP` |
-| 6 | `MobileJKNFKTPReferensiDokter.java` | API Dokter FKTP | FKTP, `URLMOBILEJKNFKTP` |
+| 6 | `MobileJKNFKTPReferensiDokter.java` | `GET /ref/poli/tanggal/{tgl}`, lalu `GET /ref/dokter/kodepoli/{kodepoli}/tanggal/{tgl}` | FKTP, `URLMOBILEJKNFKTP` |
 
 ## Aturan main di instalasi saya
 
-1. **Batasi hak akses.** Menu 1 sampai 4 menampilkan NIK, No.Kartu, No.HP, dan No.RM. Hak saya berikan hanya ke pendaftaran, rekam medis, dan IT.
+1. **Batasi hak akses.** Menu 1 sampai 3 menampilkan NIK, No.Kartu, No.HP, dan No.RM; Menu 4 hanya menampilkan No.RM, nama pasien, dan kolom pembatalan. Hak saya berikan hanya ke pendaftaran, rekam medis, dan IT.
 2. **Cek alamat bridging.** Di `setting/database.xml`, `URLAPIMOBILEJKN` harus memakai endpoint produksi, bukan `-dev`, saat RSU Budi Asta sudah operasional. Panduan kuncinya ada di [database.xml & bridging](../tutorial/database-xml.md).
 3. **Jangan pindahkan data pasien ke catatan publik.** Di halaman ini saya sengaja tidak menulis contoh NIK, kartu, atau nomor HP asli.
 
