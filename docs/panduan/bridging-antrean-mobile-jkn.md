@@ -21,13 +21,16 @@ flowchart LR
 
 Tujuan tahap ini adalah memastikan BPJS bisa memanggil webservice RS di `https://rsubudiasta.simkeskhanza.com:5000/webapps/api-bpjsfktl/`.
 
-### 1a. Buka File Manager, pastikan folder `api-bpjsfktl`
+### 1a. Buka panel satu, buka File Manager, pastikan folder `api-bpjsfktl`
 
-1. Masuk ke **panel VPS** lalu buka **File Manager**.
-2. Arahkan ke web root tempat folder webservice disimpan. Di instalasi RSU Budi Asta path-nya `/webapps/`, jadi foldernya harus terbaca sebagai **`/webapps/api-bpjsfktl/`** pada port `5000`.
-3. Aktifkan **Show Hidden Files** (Tampilkan Berkas Tersembunyi) di File Manager. Tanpa ini, berkas `.htaccess` tidak akan terlihat.
-4. Pastikan nama folder persis **`api-bpjsfktl`** dengan tanda hubung, bukan `apibpjsfktl`. Nama ini ikut menentukan URL yang didaftarkan ke BPJS, jadi jangan diganti.
-5. Di dalam folder pastikan ada tiga berkas ini:
+![File Manager panel VPS memperlihatkan folder api-bpjsfktl](../images/bridging-panel-vps.png)
+
+1. Buka **panel satu** di `panelsatu.simkeskhanza.com:8090`, lalu buka **File Manager** untuk akun `rsubudiasta.simkeskhanza.com`.
+2. Lihat kolom **CURRENT PATH**. Di RSU Budi Asta path-nya `/home/rsubudiasta.simkeskhanza.com/public_html/webapps`. Folder `api-bpjsfktl` yang ada di path inilah yang diakses publik lewat `https://rsubudiasta.simkeskhanza.com:5000/webapps/api-bpjsfktl/`.
+3. Pada foto, folder `api-bpjsfktl` sudah ada dengan izin `drwxr-xr-x` dan tanggal ubah `Dec 22 18:00`. Di folder yang sama juga ada dua arsip, `api-bpjsfktl.zip` (`Dec 9`) dan `api-bpjsfktl99.zip` (`Nov 30`). **Jangan tertukar:** yang dipanggil BPJS adalah **folder `api-bpjsfktl`**, bukan kedua file `.zip` itu. Arsipnya hanya cadangan.
+4. Klik dua kali folder `api-bpjsfktl`, lalu aktifkan **Show Hidden Files** (Tampilkan Berkas Tersembunyi) di toolbar. Tanpa ini, berkas `.htaccess` tidak terlihat.
+5. Pastikan nama folder persis **`api-bpjsfktl`** dengan tanda hubung, bukan `apibpjsfktl`. Nama ini ikut menentukan URL yang didaftarkan ke BPJS, jadi jangan diganti.
+6. Di dalam folder pastikan ada tiga berkas ini:
 
 | Berkas | Tugasnya |
 |---|---|
@@ -35,7 +38,7 @@ Tujuan tahap ini adalah memastikan BPJS bisa memanggil webservice RS di `https:/
 | `conf.php` | Koneksi ke database Khanza dan pengambilan akun BPJS |
 | `.htaccess` | Mengubah alamat seperti `/ambilantrean` menjadi `index.php?url=ambilantrean` |
 
-Kalau folder belum ada, unggah dan ekstrak isi folder `api-bpjsfktl` dari repo `mas-elkhanza/SIMRS-Khanza` ke `/webapps/api-bpjsfktl/`. Pertahankan struktur ketiga berkas itu.
+Kalau folder belum ada, unggah arsip lewat tombol **Upload**, klik **Extract**, lalu pastikan hasil ekstraknya menjadi folder `api-bpjsfktl` berisi ketiga berkas di atas. Setelah itu lanjut ke 1b untuk mengedit `conf.php` dan 1c untuk memeriksa `index.php`.
 
 ### 1b. Edit `conf.php` untuk koneksi database
 
