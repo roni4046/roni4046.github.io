@@ -54,6 +54,9 @@ Petunjuk ini mengikuti jawaban Care Center 165 yang dilaporkan [Campusnesia](htt
 4. **Kembali ke HP Anda, lalu login dengan NIK sendiri.**
 5. **Kalau pop-up masih muncul:** hubungi **Care Center 165**, sebutkan kode referensi dari pop-up dan 3 NIK yang tertera. Jalur alternatif: WhatsApp **PANDAWA 0811-8165-165** (menu perubahan/perbaikan data) atau datang ke **Kantor Cabang BPJS** membawa KTP, KK, kartu BPJS, dan HP yang dipakai.
 
+!!! tip "Solusi lapangan yang sudah diuji bila logout tidak cukup"
+    Pada uji coba langsung di RSU Budi Asta, logout dan hapus aplikasi tidak melepaskan ikatan di server BPJS, sedangkan **reset pabrik** dan **flash ulang** berhasil memutusnya. Rincian, alasan teknis, dan langkahnya ada di [Pemecahan limit 3 NIK Mobile JKN (reset pabrik & flash)](pemecahan-limit-3-nik-mobile-jkn.md).
+
 !!! warning "Jangan beri kode OTP atau password ke siapa pun"
     Petugas BPJS resmi tidak pernah meminta kode OTP, PIN, atau password. Kode referensi di pop-up aman disebut ke Care Center 165 untuk menelusuri kasus, tetapi NIK dan kode OTP tetap data pribadi.
 
