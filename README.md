@@ -1,4 +1,4 @@
-# Docs IT SIMRS Khanza
+# Docs IT Roni
 
 Situs dokumentasi statis untuk catatan kerja dan tutorial pemecahan masalah SIMRS Khanza. Dibangun dengan MkDocs Material dan diterbitkan otomatis ke GitHub Pages.
 

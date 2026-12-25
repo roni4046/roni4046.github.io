@@ -1,4 +1,4 @@
-# Docs IT SIMRS Khanza
+# Docs IT Roni
 
 Catatan kerja dan tutorial pemecahan masalah untuk tim IT Support yang mendampingi SIMRS Khanza. Isi halaman ini ditulis oleh orang yang menjalankan sistem di lapangan, bukan oleh vendor, jadi fokusnya pada hal yang benar-benar dibutuhkan saat ada gangguan.
 
