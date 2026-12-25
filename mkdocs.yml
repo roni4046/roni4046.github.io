@@ -89,6 +89,7 @@ nav:
       - Instalasi FRISTA (face recognition): informasi/frista.md
       - Instalasi sidik jari (fingerprint): informasi/fingerprint.md
       - Pengajuan user & pakta integritas: informasi/pakta-integritas.md
+  - Lainnya: lainnya/xiaomi-flash-tool.md
   - Checklist:
       - Checklist harian: checklist/harian.md
       - Checklist backup: checklist/backup.md
