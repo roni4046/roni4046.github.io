@@ -1,6 +1,8 @@
 # Docs IT Roni
 
-Catatan kerja dan tutorial pemecahan masalah untuk tim IT Support yang mendampingi SIMRS Khanza. Isi halaman ini ditulis oleh orang yang menjalankan sistem di lapangan, bukan oleh vendor, jadi fokusnya pada hal yang benar-benar dibutuhkan saat ada gangguan.
+Dokumentasi ini berawal dari catatan pribadi hasil uji coba dan pengalaman kerja saya di lapangan, bukan dari materi resmi vendor. Mulanya untuk menyimpan langkah penanganan SIMRS Khanza, lalu berkembang jadi arsip pengetahuan dari berbagai pekerjaan yang saya jalani: jaringan dan MikroTik, server Ubuntu dan MariaDB, VPS, integrasi layanan BPJS dan RME SATUSEHAT, service komputer, mengajar teknik komputer, serta dasar Python dan analisis data.
+
+Saya menulis apa yang benar-benar saya coba dan perbaiki, termasuk jalan buntu yang sempat ditemui, supaya bisa dibuka lagi saat menghadapi kasus serupa. SIMRS Khanza tetap jadi bagian besar di sini, tetapi bukan satu-satunya; topik lain akan terus saya tambahkan seiring pekerjaan dan riset berikutnya. Riwayat lengkapnya ada di [Profil & CV Roni Saputra](profil.md).
 
 !!! warning "Jangan tulis data pasien di sini"
     Situs ini **publik**. Jangan pernah memasukkan data pasien, NIK, nomor BPJS, kata sandi, token, alamat IP sensitif, atau nama petugas tanpa izin. Gunakan contoh nama seperti `User A` atau `RS Contoh`.
