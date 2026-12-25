@@ -11,17 +11,40 @@ Catatan gabungan saya untuk **Redmi Note 10 5G** (kode perangkat `camellia` / `c
 |---|---|---|
 | **Firmware original (resmi)** | Fastboot full ROM, 4 GB, MD5 `5390f3f07c6d1fc9545cd7dd39d2ded6` | [Halaman resmi V12.5.4.0.RKSIDXM](https://xmfirmwareupdater.com/miui/camellian/stable/V12.5.4.0.RKSIDXM/) · [Download fastboot](https://xmfirmwareupdater.com/go/r41265-lBDGS5csdI/) |
 | **CLEAN v4 (build ulang)** | Arsip RAR 3.311.985.548 byte, dibagi 2 karena batas GitHub Release di bawah 2 GiB per file | [Bagian 1 (.001)](https://github.com/roni4046/roni4046.github.io/releases/download/camellian-clean-v4/camellian_id_global_images_V12.5.4.0.RKSIDXM_20220415.0000.00_11.0_global_CLEAN_v4.rar.001) · [Bagian 2 (.002)](https://github.com/roni4046/roni4046.github.io/releases/download/camellian-clean-v4/camellian_id_global_images_V12.5.4.0.RKSIDXM_20220415.0000.00_11.0_global_CLEAN_v4.rar.002) |
-| **Halaman Release** | Semua berkas arsip dan catatan pendukung | [Release camellian-clean-v4](https://github.com/roni4046/roni4046.github.io/releases/tag/camellian-clean-v4) |
-| **Catatan & daftar lengkap** | Pendamping CLEAN v4 | [CATATAN_LENGKAP_v4_vs_ORIGINAL.txt](https://github.com/roni4046/roni4046.github.io/releases/download/camellian-clean-v4/CATATAN_LENGKAP_v4_vs_ORIGINAL.txt) · [CATATAN_FLASH_MIFLASH2020_v4.txt](https://github.com/roni4046/roni4046.github.io/releases/download/camellian-clean-v4/CATATAN_FLASH_MIFLASH2020_v4.txt) · [DAFTAR_APLIKASI_DIHAPUS.txt](https://github.com/roni4046/roni4046.github.io/releases/download/camellian-clean-v4/DAFTAR_APLIKASI_DIHAPUS.txt) |
+| **Halaman Release** | Kedua bagian arsip CLEAN v4 | [Release camellian-clean-v4](https://github.com/roni4046/roni4046.github.io/releases/tag/camellian-clean-v4) |
+| **Catatan lengkap 1: perbandingan** | Ukuran, 100 path yang dihapus, perubahan image, script, dan verifikasi | [Perbandingan CLEAN v4 vs Original](perbandingan-clean-v4-original.md) |
+| **Catatan lengkap 2: cara flash** | Driver, fastboot, opsi MiFlash 2020, boot pertama, dan pemecahan masalah | [Cara flash CLEAN v4 dengan MiFlash 2020](cara-flash-clean-v4-miflash2020.md) |
 | **CLEAN v2 (arsip lokal)** | Dasar sebelum v4, tidak diunggah ke Release | Tersimpan lokal sebagai `..._global_CLEAN_v2.zip` (3.803.740.834 byte) |
 
-**Gabungkan kedua bagian RAR** di satu folder sebelum diekstrak:
+## Cara unduh, gabungkan, dan ekstrak CLEAN v4 dengan WinRAR
 
-```cmd
-copy /b "camellian_id_global_images_V12.5.4.0.RKSIDXM_20220415.0000.00_11.0_global_CLEAN_v4.rar.001"+"camellian_id_global_images_V12.5.4.0.RKSIDXM_20220415.0000.00_11.0_global_CLEAN_v4.rar.002" "camellian_id_global_images_V12.5.4.0.RKSIDXM_20220415.0000.00_11.0_global_CLEAN_v4.rar"
-```
+Arsip CLEAN v4 berukuran 3.311.985.548 byte (3,08 GiB), di atas batas 2 GiB per berkas GitHub Release. Karena itu arsipnya dibagi menjadi **dua bagian biner** yang harus **digabungkan dulu menjadi satu `.rar` utuh** sebelum dibuka WinRAR. Siapkan ruang kosong sekitar 12 GB di PC selama proses.
 
-SHA256 berkas RAR hasil gabungan: `9BE84A6D69E55D7301CDD56FEA7A25C89D3A7DD4D24482182CBC95D9A4BA9155`.
+1. **Unduh kedua bagian ke satu folder kosong.** Klik [Bagian 1 (.001)](https://github.com/roni4046/roni4046.github.io/releases/download/camellian-clean-v4/camellian_id_global_images_V12.5.4.0.RKSIDXM_20220415.0000.00_11.0_global_CLEAN_v4.rar.001) dan [Bagian 2 (.002)](https://github.com/roni4046/roni4046.github.io/releases/download/camellian-clean-v4/camellian_id_global_images_V12.5.4.0.RKSIDXM_20220415.0000.00_11.0_global_CLEAN_v4.rar.002), lalu simpan keduanya di folder yang sama dengan path pendek tanpa spasi, misalnya `D:\mi\clean_v4_part`. **Jangan mengganti nama** kedua berkas dan jangan memindahkan salah satunya.
+2. **Cek ukuran tiap bagian** sebelum lanjut: `.001` tepat **1.660.944.384 byte** dan `.002` tepat **1.651.041.164 byte**. Bila ukurannya kurang, unduhan terputus; unduh ulang bagian itu sampai ukurannya cocok. Pastikan tidak ada berkas sementara `.crdownload` yang tertinggal.
+3. **Gabungkan dalam urutan yang benar** (`.001` dulu, lalu `.002`) lewat *Command Prompt* di folder tersebut. Perintah `copy /b` menyambung kedua potongan biner apa adanya tanpa menambah karakter:
+
+   ```cmd
+   cd /d D:\mi\clean_v4_part
+   copy /b "camellian_id_global_images_V12.5.4.0.RKSIDXM_20220415.0000.00_11.0_global_CLEAN_v4.rar.001"+"camellian_id_global_images_V12.5.4.0.RKSIDXM_20220415.0000.00_11.0_global_CLEAN_v4.rar.002" "camellian_id_global_images_V12.5.4.0.RKSIDXM_20220415.0000.00_11.0_global_CLEAN_v4.rar"
+   ```
+
+   Hasilnya satu berkas `camellian_id_global_images_V12.5.4.0.RKSIDXM_20220415.0000.00_11.0_global_CLEAN_v4.rar` sebesar **3.311.985.548 byte**.
+4. **Cek hash hasil gabungan** agar pasti tidak ada bit yang rusak atau tertukar:
+
+   ```cmd
+   certutil -hashfile "camellian_id_global_images_V12.5.4.0.RKSIDXM_20220415.0000.00_11.0_global_CLEAN_v4.rar" SHA256
+   ```
+
+   Hasil yang diharapkan: `9BE84A6D69E55D7301CDD56FEA7A25C89D3A7DD4D24482182CBC95D9A4BA9155`. Bila berbeda, jangan diekstrak; unduh ulang bagian yang bermasalah lalu gabungkan lagi.
+5. **Buka berkas `.rar` gabungan dengan WinRAR.** Klik kanan berkas `.rar` itu, pilih **Extract To** (atau tombol *Extract To* di bilah WinRAR), lalu arahkan ke folder tujuan berpath pendek tanpa spasi, misalnya `D:\mi\v4`. Centang juga **Test** di WinRAR bila ingin memeriksa integritas arsip sebelum ekstrak. Tunggu sampai selesai.
+6. **Pastikan hasil ekstrak benar.** Di dalam `D:\mi\v4` harus ada `flash_all.bat`, `misc.txt`, dan folder `images` berisi `super.img`, `cust.img`, dan `vbmeta.img`. Itu **folder induk** yang dipilih di MiFlash, bukan folder `images`.
+
+!!! warning "Kesalahan umum saat menggabungkan"
+    - **Jangan klik dua kali `.001` atau `.002`** dan mengira WinRAR akan menyatukannya otomatis. Nama `.rar.001` dan `.rar.002` adalah potongan biner hasil pembagian, bukan format *split archive* RAR standar (`.r00`, `.r01`, atau `.part1.rar`), jadi WinRAR tidak mengenalinya sebagai satu arsip.
+    - **Jangan mengekstrak `.002` sendiri**; itu bukan arsip terpisah.
+    - **Jangan menjalankan `copy /b` dengan urutan terbalik** (`.002` lalu `.001`). Arsip tidak akan bisa dibuka.
+    - **Jangan langsung memilih folder hasil ekstrak di dalam folder ber-spasi atau terlalu dalam**, karena script flash bisa gagal membaca path.
 
 ## Identitas firmware original
 
@@ -54,7 +77,7 @@ CLEAN v4 mempertahankan struktur folder yang sama persis dengan original. Yang b
 - **Product (11 path):** Drive, Duo, Photos, Podcasts, Videos, YTMusic, GoogleOne, Wellbeing, AndroidAutoStub, POCOCOMMUNITY_OVERSEA, dan **YouTube** (tambahan khusus v4). Aplikasi Google inti seperti Play Store, GmsCore, WebView, dan Gboard tetap utuh.
 - **Cust (36 path):** 17 aplikasi mitra wilayah Indonesia (Amazon, Booking, Facebook, LinkedIn, Genshin Impact, Netflix, TikTok/Trill, Tokopedia, MangaToon, Trendyol, dan lain-lain) beserta 19 berkas daftar rekomendasi dan tanda tangan `.sig`.
 
-Daftar path lengkap ada di [DAFTAR_APLIKASI_DIHAPUS.txt](https://github.com/roni4046/roni4046.github.io/releases/download/camellian-clean-v4/DAFTAR_APLIKASI_DIHAPUS.txt).
+Daftar 100 path lengkap ada di [Perbandingan CLEAN v4 vs Original](perbandingan-clean-v4-original.md).
 
 **Yang sengaja dipertahankan:** Settings, MiuiSystemUI, MiuiHome/MiLauncher, SecurityCenter, Kamera, Galeri, jam alarm, telepon dan jaringan (MtkTeleService, InCallUI, MMS, Bluetooth, NFC), penyedia data, serta layanan Google inti. Folder `vendor` di dalam `super` dan semua image bootloader/modem tidak diubah.
 
@@ -82,7 +105,9 @@ Alih-alih menghapus Updater, v4 menambahkan tiga baris ke `/system/etc/hosts` (m
 
 Dua host pertama terbaca dari dalam APK Updater, sedangkan `bigota.d.miui.com` adalah host berkas ROM. Efeknya: pemeriksaan versi baru gagal jaringan, tidak ada notifikasi OTA, menu versi MIUI tetap bisa dibuka, dan login akun Xiaomi maupun layanan Google tidak terblokir. Bila Xiaomi mengganti alamat server di masa depan, blokir ini bisa tidak berlaku lagi.
 
-## Cara flash dengan MiFlash 2020
+## Cara flash dengan MiFlash 2020 (ringkasan)
+
+Langkah lengkap dari pasang driver, masuk fastboot, pilih opsi, sampai boot pertama dan pemecahan masalah ada di [Cara flash CLEAN v4 dengan MiFlash 2020](cara-flash-clean-v4-miflash2020.md).
 
 Alat yang dipakai: [Xiaomi Flash Tool 20200314](xiaomi-flash-tool.md) dan, bila PC belum mengenali HP di mode Fastboot, [Minimal ADB and Fastboot Tool](minimal-adb-fastboot.md). Keduanya perlu driver fastboot yang terlihat di Device Manager sebagai **Android Bootloader Interface**.
 
@@ -102,4 +127,4 @@ Alat yang dipakai: [Xiaomi Flash Tool 20200314](xiaomi-flash-tool.md) dan, bila 
 | Progress diam di `super.img` | Normal untuk 4,83 GB; tunggu sampai selesai atau ada pesan error tertulis |
 | `flash_all_lock` | Sengaja dimatikan di v4; jangan dipakai dan jangan mengunci bootloader |
 
-Terkait: [Xiaomi Flash Tool 20200314](xiaomi-flash-tool.md) · [Minimal ADB and Fastboot Tool](minimal-adb-fastboot.md).
+Terkait: [Perbandingan CLEAN v4 vs Original](perbandingan-clean-v4-original.md) · [Cara flash CLEAN v4 dengan MiFlash 2020](cara-flash-clean-v4-miflash2020.md) · [Xiaomi Flash Tool 20200314](xiaomi-flash-tool.md) · [Minimal ADB and Fastboot Tool](minimal-adb-fastboot.md).
