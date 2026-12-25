@@ -57,6 +57,7 @@ nav:
       - Alur penanganan gangguan: panduan/alur-support.md
       - Format laporan masalah: panduan/standar-laporan.md
       - Panduan daftar Mobile JKN (download, NIK, nomor HP, OTP): panduan/daftar-mobile-jkn.md
+      - Notifikasi gagal login Mobile JKN (batas 3 NIK per HP): panduan/notifikasi-gagal-3-nik-mobile-jkn.md
       - Bridging antrean online Mobile JKN: panduan/bridging-antrean-mobile-jkn.md
       - Enam menu JKN untuk antrean Mobile JKN: panduan/menu-jkn-mobile.md
       - Panduan khusus Task ID Mobile JKN: panduan/task-id-mobile-jkn.md

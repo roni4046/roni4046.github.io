@@ -161,7 +161,7 @@ Ini penyebab paling sering pendaftaran ditolak dan OTP tidak pernah sampai.
 - Kalau nomor yang dimasukkan sudah dipakai peserta lain, aplikasi menolak dengan pesan ***"Nomor handphone yang anda masukkan sudah pernah digunakan oleh peserta lain"*** atau ***"nomor HP sudah terdaftar"***.
 - Penyebab bentrokan yang umum: anggota satu KK memakai nomor yang sama, nomor lama belum dilepas dari akun sebelumnya, nomor yang dikembalikan operator lalu dipakai lagi, atau pendaftaran lama yang gagal di tengah jalan tetapi nomornya sudah tercatat.
 - **Tanggungan keluarga tidak perlu akun sendiri:** untuk anak/orang tua yang masih tercatat sebagai tanggungan dalam satu KK, satu akun Mobile JKN milik kepala keluarga cukup untuk melihat dan mengelola data keluarga. Jadi tidak perlu meminjam nomor mereka.
-- **Batas perangkat:** muncul pesan *"Perangkat Anda sudah digunakan untuk login oleh lebih dari 3 NIK yang berbeda"* bila satu HP dipakai login lebih dari **3 NIK** (dilaporkan pengguna dan dikonfirmasi lewat Care Center 165). Solusinya: keluar dari akun lain di HP itu, login akun tersebut di HP pemiliknya, lalu login kembali akun Anda; bila masih terkunci hubungi **165**.
+- **Batas perangkat:** muncul pesan *"Perangkat Anda sudah digunakan untuk login oleh lebih dari 3 NIK yang berbeda"* bila satu HP dipakai login lebih dari **3 NIK** (dilaporkan pengguna dan dikonfirmasi lewat Care Center 165). Teks pop-up lengkap, tangkapan layar, dan langkah pelepasannya ada di [Notifikasi gagal login Mobile JKN (batas 3 NIK per HP)](notifikasi-gagal-3-nik-mobile-jkn.md).
 - **Jangan pinjam nomor orang lain** untuk OTP: kode itu kunci akun dan data kesehatan Anda.
 
 **Kenapa ada artikel lama yang bilang "nomor HP harus sama dengan data BPJS"?**
@@ -236,7 +236,7 @@ Sumber: [Manual Pelayanan Program JKN](https://www.bpjs-kesehatan.go.id/user-man
 | "Data tidak ditemukan" / verifikasi data gagal | NIK, nama, atau tanggal lahir tidak sama dengan Dukcapil | Cocokkan persis dengan e-KTP/KK; kalau data Dukcapil yang salah, perbaiki ke Dukcapil dulu |
 | Verifikasi wajah gagal | Cahaya belakang, kacamata/masker/topi, wajah di luar bingkai | Cahaya depan merata, lepas aksesoris, posisikan wajah sejajar kamera, ikuti instruksi gerak |
 | Menu antrean masih terkunci | Akun belum terverifikasi penuh | Ulangi verifikasi nomor HP/email sampai tuntas |
-| "Lebih dari 3 NIK pada perangkat ini" | Batas perangkat 3 NIK | Logout akun lain, pindahkan login ke HP masing-masing, hubungi 165 bila masih diblokir |
+| "Lebih dari 3 NIK pada perangkat ini" | Batas perangkat 3 NIK | [Ikuti langkah pelepasan ikatan perangkat](notifikasi-gagal-3-nik-mobile-jkn.md#cara-mengatasi-langkah-demi-langkah), lalu hubungi 165 bila masih diblokir |
 | Aplikasi tidak bisa diinstal | Android di bawah 10 (versi 5.1.0) | Update Android; atau pakai versi lama 4.16.1 (Android 8.0+) dengan keterbatasan fitur/dukungan |
 | Lupa password | — | Halaman login → **Lupa Kata Sandi** → isi NIK + captcha → pilih **SMS / Email / Pertanyaan Data Pribadi** |
 
