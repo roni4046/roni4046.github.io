@@ -22,6 +22,7 @@ Saya menulis apa yang benar-benar saya coba dan perbaiki, termasuk jalan buntu y
 | Mau build ulang aplikasi dengan bantuan AI | [Tutorial Copilot Agent](tutorial/rebuild-dengan-copilot.md) |
 | Mau mengisi kunci bridging di `database.xml` | [Panduan database.xml & bridging](tutorial/database-xml.md) |
 | Mau urus akses & validasi BPJS | [Akses dev & Trustmark](informasi/akses-server-development.md), [Akun Trustmark](informasi/pendaftaran-akun-trustmark.md), [FRISTA](informasi/frista.md), [Fingerprint](informasi/fingerprint.md), [Pakta integritas](informasi/pakta-integritas.md) |
+| Mau unduh aplikasi, daftar akun Mobile JKN, atau urus nomor HP/OTP | [Panduan daftar Mobile JKN](panduan/daftar-mobile-jkn.md) |
 | Mau pasang atau cek bridging Mobile JKN | [Bridging antrean online](panduan/bridging-antrean-mobile-jkn.md), [database.xml & bridging](tutorial/database-xml.md) |
 | Mau pantau antrean Mobile JKN | [Enam menu JKN](panduan/menu-jkn-mobile.md), [aturan Task ID 1-7](panduan/task-id-mobile-jkn.md), [referensi pendaftaran](panduan/referensi-pendaftaran-jkn.md), [antrean per tanggal](panduan/antrean-per-tanggal-jkn.md), [batal pendaftaran](panduan/batal-pendaftaran-jkn.md) |
 | Mau cek delapan indikator kepatuhan RS | [Dashboard kepatuhan SIPATUH](panduan/sipatuh-kepatuhan.md) |
