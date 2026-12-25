@@ -91,6 +91,7 @@ nav:
       - Pengajuan user & pakta integritas: informasi/pakta-integritas.md
   - Lainnya:
       - Flash HP Xiaomi dengan Xiaomi Flash Tool: lainnya/xiaomi-flash-tool.md
+      - Minimal ADB and Fastboot Tool: lainnya/minimal-adb-fastboot.md
   - Checklist:
       - Checklist harian: checklist/harian.md
       - Checklist backup: checklist/backup.md

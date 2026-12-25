@@ -21,3 +21,5 @@ Catatan pengetahuan saya tentang pemasangan firmware resmi (stock ROM) pada HP X
 - Cadangkan foto, kontak, dan data penting dulu, terutama bila memilih `clean all` atau `clean all and lock`.
 - Unduh alat dan firmware hanya dari sumber yang dipercaya, dan jangan menuliskan nomor IMEI atau data pribadi HP ke catatan publik ini.
 - Halaman unduhan di atas dikelola pihak ketiga, bukan situs resmi Xiaomi Corporation.
+
+Terkait: [Minimal ADB and Fastboot Tool](minimal-adb-fastboot.md) bila komputer belum mendeteksi HP di mode Fastboot.
