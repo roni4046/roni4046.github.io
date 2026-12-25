@@ -18,7 +18,7 @@ Hasil pengamatan lapangan: saat aplikasi Mobile JKN dipasang dan dipakai login, 
 ```mermaid
 flowchart LR
   A["HP terkena limit 3 NIK"] --> B{"Bisa reset pabrik?"}
-  B -- "Ya" --> C["Cadangkan data, lalu reset pabrik<br/>â†’ login Play â†’ instal & login JKN"]
+  B -- "Ya" --> C["Cadangkan data, lalu reset pabrik<br/>→ login Play → instal & login JKN"]
   B -- "Tidak / butuh teknisi" --> D["Flash ulang dengan firmware cocok<br/>MiFlash 2020, clean all"]
   C --> E["Server BPJS membaca perangkat baru<br/>kuota 3 NIK kembali"]
   D --> E
@@ -59,11 +59,11 @@ Yang perlu disiapkan: firmware yang **benar-benar cocok dengan tipe HP**, driver
 
 | Aspek | Logout / hapus aplikasi | Reset pabrik | Flash ulang | Hubungi 165 |
 |---|---|---|---|---|
-| Memutus ikatan 3 NIK di uji lapangan | â€” | âœ“ | âœ“ | âœ“ (lewat petugas) |
-| Tanpa menghapus semua data HP | âœ“ | â€” | â€” | âœ“ |
-| Bisa dilakukan pemula | âœ“ | âœ“ | â€” | âœ“ |
-| Butuh firmware & alat khusus | â€” | â€” | âœ“ | â€” |
-| Cocok bila HP tidak bisa masuk menu | â€” | â€” | âœ“ | âœ“ |
+| Memutus ikatan 3 NIK di uji lapangan | — | ✓ | ✓ | ✓ (lewat petugas) |
+| Tanpa menghapus semua data HP | ✓ | — | — | ✓ |
+| Bisa dilakukan pemula | ✓ | ✓ | — | ✓ |
+| Butuh firmware & alat khusus | — | — | ✓ | — |
+| Cocok bila HP tidak bisa masuk menu | — | — | ✓ | ✓ |
 
 ## Alur pilih solusi
 
