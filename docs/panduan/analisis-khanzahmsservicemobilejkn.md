@@ -155,6 +155,19 @@ CREATE TABLE `referensi_mobilejkn_bpjs_taskid` (
 );
 ```
 
+### Fungsi service JAR JKN tiap siklus 10 menit
+
+Service `KhanzaHMSServiceMobileJKN.jar` berjalan terus dan tiap **10 menit tepat detik `01`** (`frmUtama.java:220`) menjalankan urutan ini:
+
+1. **Baca database produksi untuk mendeteksi seluruh progres Task ID.** Koneksi di-refresh tiap siklus lewat `koneksiDB.condb()` (`frmUtama.java:249`). Tabel sumbernya mengikuti skema [`sik.sql`](https://github.com/mas-elkhanza/SIMRS-Khanza/blob/master/sik.sql): `referensi_mobilejkn_bpjs`, `referensi_mobilejkn_bpjs_batal`, `referensi_mobilejkn_bpjs_taskid`, `reg_periksa`, `mutasi_berkas`, `pemeriksaan_ralan`, `resep_obat`, `poliklinik`, `dokter`, `pasien`, `jadwal`, `maping_dokter_dpjpvclaim`, dan `maping_poli_bpjs`. Dari kolom waktu di tabel itulah service **mendeteksi tahap mana yang sudah terjadi** (Task ID `3, 4, 5, 6, 7, 99`), bukan membaca kolom `taskid` lalu mengirim semua isi enum.
+2. **Kirim antrean baru yang belum terkirim.** Baris `statuskirim='Belum'` dikirim ke `/antrean/add` untuk pasien JKN (`nobooking` dari callback) dan Non-JKN (`no_rawat` sebagai `kodebooking`), lalu ditandai `statuskirim='Sudah'` kalau BPJS menjawab `200`, `208`, atau `message="Ok"`.
+3. **Kirim pembatalan beserta Task ID `99`.** Baris `referensi_mobilejkn_bpjs_batal` dengan `statuskirim='Belum'` dikirim ke `/antrean/batal`, lalu Task ID `99` lewat `/antrean/updatewaktu` memakai `tanggalbatal`.
+4. **Kirim Task ID progres kunjungan ke API JKN BPJS tiap 10 menit.** Untuk tiap Task ID yang terdeteksi di langkah 1, service menginsert penanda ke `referensi_mobilejkn_bpjs_taskid` dulu, baru POST `/antrean/updatewaktu` dengan `waktu` milidetik; penanda dihapus kalau respons bukan `200`. Di antara Task `5` dan `6`, jika ada `resep_obat.no_resep`, service juga mengirim `/antrean/farmasi/add`.
+5. **Ulangi jalur Non-JKN / BPS Onsite** dengan `kodebooking = no_rawat`, estimasi `no_reg * 5` menit (JAR lama `* 10`), dan Task ID `3, 4, 5, farmasi, 6, 7, 99`.
+6. **Tampilkan hasil tiap langkah di `TeksArea`** sebagai `Menjalankan WS ...` lalu `respon WS BPJS : <code> <message>`, supaya petugas bisa melihat siklus jalan dan diterima BPJS.
+
+Ringkasnya: **baca tabel produksi → deteksi progres Task ID → kirim antrean/batal/farmasi + Task ID ke `URLAPIMOBILEJKN` → catat penanda & log**, diulang tiap 10 menit.
+
 Tiga fakta yang perlu dipahami operator:
 1. **Task ID `1` dan `2` ada di enum database, tetapi tidak dikirim oleh service ini.** Kode service hanya mengirim `3,4,5,6,7,99`. BPJS yang menentukan nama resmi tiap ID, dan dialog `BPJSTaskIDMobileJKN` menampilkan `taskname` langsung dari BPJS lewat `/antrean/getlisttask`, jadi bukan label di kode Khanza yang jadi acuan akhir.
 2. **`referensi_mobilejkn_bpjs_taskid` adalah antrean kirim + penanda dedup**, bukan log histori: insert sebelum POST, delete saat `metadata.code != "200"`. Kalau request melempar exception, baris penanda **tidak dihapus** (hanya `catch` mencetak `Notifikasi Bridging`), sehingga pengiriman ulang bergantung pada insert berikutnya; ini perlu diuji di RS sebelum mengandalkan retry otomatis.
