@@ -16,9 +16,10 @@ Berkas berikut adalah versi build yang sudah saya uji sendiri, diunggah sebagai 
 | Google Drive (Windows) | [KhanzaHMSWindows folder](https://drive.google.com/drive/folders/1jXuvoJlvwURlDkeTCbZo_Xuj16QznJkI) | Build resmi YASKI untuk Windows, versi terbaru (Desember 2026) |
 
 **Cara unduh dan ekstrak:**
-1. Klik tautan **KhanzaHMSWindows12-26.rar** di atas. Bila browser membuka halaman Release, klik nama berkas tersebut untuk memulai unduhan.
+1. Klik tautan **KhanzaHMSWindows12-26.rar** di atas. Bila browser membuka halaman Release, klik nama berkas tersebut untuk memulai unduhan. **Cek nama berkas hasil unduhan:** harus tepat `KhanzaHMSWindows12-26.rar` dan berakhiran `.rar`, bukan `.zip` atau nama yang terpotong.
 2. Setelah selesai, cocokkan ukuran berkas `828.999.179 byte` (bisa dicek lewat *Properties* di Windows). Untuk cek lebih teliti, jalankan `certutil -hashfile KhanzaHMSWindows12-26.rar SHA256` dan bandingkan dengan SHA256 di tabel.
-3. Simpan berkas ke folder dengan path pendek (mis. `D:\khanza\build\`) sebelum diekstrak dengan WinRAR (`Extract To`), agar tidak terkena batas panjang path Windows saat ekstraksi.
+3. Simpan berkas ke folder dengan path pendek (mis. `D:\khanza\build\`) sebelum diekstrak dengan WinRAR (`Extract To`), agar tidak terkena batas panjang path Windows saat ekstraksi. **Cek nama folder hasil ekstrak:** pastikan isinya langsung berisi `khanza.jar`, `lib`, `report`, `setting`, `webapps`, dan launcher `.bat` (bukan folder berlapis atau nama yang berubah).
+4. **Jangan lupa edit folder `setting` sebelum menjalankan aplikasi.** Buka `setting/database.xml`, lalu isi alamat server, database, port, user, dan password dalam bentuk terenkripsi memakai `KhanzaPengenkripsiTeks.jar`. Petunjuk lengkapnya: [Pemasangan sisi client: Atur Koneksi Server di `setting/database.xml`](https://roni4046.github.io/pemasangan/client/#3-atur-koneksi-server-di-settingdatabasexml).
 
 ---
 
