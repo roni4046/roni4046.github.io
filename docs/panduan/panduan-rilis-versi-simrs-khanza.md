@@ -6,13 +6,14 @@ Disusun 26 Desember 2026 dari repositori resmi [mas-elkhanza/SIMRS-Khanza](https
 
 ---
 
-## Unduhan langsung: build versi 12-26 (sudah diuji)
+## Unduhan: build versi 12-26 (sudah diuji)
 
-Berkas berikut adalah versi build yang sudah saya uji sendiri, tersedia sebagai unduhan langsung dari repo ini:
+Berkas berikut adalah versi build yang sudah saya uji sendiri. Karena ukurannya ~794 MB (melebihi batas 100 MB per berkas GitHub), berkas **tidak disimpan di repo ini**.
 
-| Berkas | Ukuran | Keterangan | Unduhan langsung |
-|---|---:|---|---|
-| `KhanzaHMSWindows12-26.rar` | ~794 MB | Build SIMRS Khanza untuk Windows, versi 12-26, sudah diuji | [Unduh KhanzaHMSWindows12-26.rar](../downloads/KhanzaHMSWindows12-26.rar) |
+| Sumber | Tautan | Keterangan |
+|---|---|---|
+| Google Drive (Windows) | [KhanzaHMSWindows folder](https://drive.google.com/drive/folders/1jXuvoJlvwURlDkeTCbZo_Xuj16QznJkI) | Build resmi YASKI untuk Windows, versi terbaru (Desember 2026) |
+| Berkas ujian lokal | `KhanzaHMSWindows12-26.rar` (~794 MB) | Tersedia di komputer lokal (`D:\openbot\OpenBot\PortableData\home\OpenBot\Shared\KhanzaHMSWindows12-26.rar`). Bisa diunggah ke GitHub Release sebagai aset unduhan langsung bila diperlukan. |
 
 > Simpan berkas ke folder dengan path pendek (mis. `D:\khanza\build\`) sebelum diekstrak, agar tidak terkena batas panjang path Windows saat ekstraksi.
 
