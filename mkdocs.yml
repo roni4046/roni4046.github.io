@@ -66,6 +66,7 @@ nav:
       - Antrean per tanggal Mobile JKN: panduan/antrean-per-tanggal-jkn.md
       - Batal pendaftaran Mobile JKN: panduan/batal-pendaftaran-jkn.md
       - Dashboard kepatuhan SIPATUH: panduan/sipatuh-kepatuhan.md
+      - Panduan Rilis & Versi SIMRS / SIMKES Khanza: panduan/panduan-rilis-versi-simrs-khanza.md
   - Panduan Pemasangan:
       - Ringkasan & arsitektur: pemasangan/index.md
       - Sisi server (Ubuntu): pemasangan/server.md
