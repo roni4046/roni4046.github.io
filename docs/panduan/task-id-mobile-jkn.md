@@ -107,4 +107,4 @@ Menu ini menampilkan NIK, No.Kartu, No.HP, dan No.RM. Saya batasi hanya untuk pe
 - [ ] Waktu RS dan Waktu BPJS tidak jauh berbeda
 - [ ] Tidak ada NIK atau nomor kartu yang disalin ke catatan publik
 
-Terkait: [Enam menu JKN di SIMRS Khanza](menu-jkn-mobile.md) dan [Antrean Per Tanggal Mobile JKN](menu-jkn-mobile.md#2-antrean-per-tanggal-mobile-jkn).
+Terkait: [Enam menu JKN di SIMRS Khanza](menu-jkn-mobile.md), [Antrean Per Tanggal Mobile JKN](menu-jkn-mobile.md#2-antrean-per-tanggal-mobile-jkn), dan [Analisis KhanzaHMSServiceMobileJKN (pengirim Task ID 3-7 & 99)](analisis-khanzahmsservicemobilejkn.md).

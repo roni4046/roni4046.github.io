@@ -25,6 +25,7 @@ Saya menulis apa yang benar-benar saya coba dan perbaiki, termasuk jalan buntu y
 | Mau unduh aplikasi, daftar akun Mobile JKN, atau urus nomor HP/OTP | [Panduan daftar Mobile JKN](panduan/daftar-mobile-jkn.md) |
 | Muncul notifikasi "perangkat sudah dipakai lebih dari 3 NIK" | [Notifikasi gagal login Mobile JKN](panduan/notifikasi-gagal-3-nik-mobile-jkn.md), [Pemecahan limit 3 NIK (reset pabrik & flash)](panduan/pemecahan-limit-3-nik-mobile-jkn.md) |
 | Mau pasang atau cek bridging Mobile JKN | [Bridging antrean online](panduan/bridging-antrean-mobile-jkn.md), [database.xml & bridging](tutorial/database-xml.md) |
+| Mau cek kerja service antrean, Task ID, atau beda JAR lama vs GitHub | [Analisis KhanzaHMSServiceMobileJKN](panduan/analisis-khanzahmsservicemobilejkn.md) |
 | Mau pantau antrean Mobile JKN | [Enam menu JKN](panduan/menu-jkn-mobile.md), [aturan Task ID 1-7](panduan/task-id-mobile-jkn.md), [referensi pendaftaran](panduan/referensi-pendaftaran-jkn.md), [antrean per tanggal](panduan/antrean-per-tanggal-jkn.md), [batal pendaftaran](panduan/batal-pendaftaran-jkn.md) |
 | Mau cek delapan indikator kepatuhan RS | [Dashboard kepatuhan SIPATUH](panduan/sipatuh-kepatuhan.md) |
 | Mau cek rutin harian | [Checklist harian](checklist/harian.md) |
