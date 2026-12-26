@@ -8,14 +8,17 @@ Disusun 26 Desember 2026 dari repositori resmi [mas-elkhanza/SIMRS-Khanza](https
 
 ## Unduhan: build versi 12-26 (sudah diuji)
 
-Berkas berikut adalah versi build yang sudah saya uji sendiri. Karena ukurannya ~794 MB (melebihi batas 100 MB per berkas GitHub), berkas **tidak disimpan di repo ini**.
+Berkas berikut adalah versi build yang sudah saya uji sendiri, diunggah sebagai aset [GitHub Release `khanza-hms-windows-12-26`](https://github.com/roni4046/roni4046.github.io/releases/tag/khanza-hms-windows-12-26). Karena ukurannya 828.999.179 byte (~791 MB, melebihi batas 100 MB per berkas repositori), berkas tidak ikut di-commit ke repo, melainkan tersedia lewat tautan unduhan langsung di bawah.
 
 | Sumber | Tautan | Keterangan |
 |---|---|---|
+| **Unduhan langsung (build sudah diuji)** | [KhanzaHMSWindows12-26.rar](https://github.com/roni4046/roni4046.github.io/releases/download/khanza-hms-windows-12-26/KhanzaHMSWindows12-26.rar) | 828.999.179 byte (~791 MB); SHA256 `8265F38C9BFAE4DD45463C1BA343A5208086D7C2A0493135780144DB9F7E98D0` |
 | Google Drive (Windows) | [KhanzaHMSWindows folder](https://drive.google.com/drive/folders/1jXuvoJlvwURlDkeTCbZo_Xuj16QznJkI) | Build resmi YASKI untuk Windows, versi terbaru (Desember 2026) |
-| Berkas ujian lokal | `KhanzaHMSWindows12-26.rar` (~794 MB) | Tersedia di komputer lokal (`D:\openbot\OpenBot\PortableData\home\OpenBot\Shared\KhanzaHMSWindows12-26.rar`). Bisa diunggah ke GitHub Release sebagai aset unduhan langsung bila diperlukan. |
 
-> Simpan berkas ke folder dengan path pendek (mis. `D:\khanza\build\`) sebelum diekstrak, agar tidak terkena batas panjang path Windows saat ekstraksi.
+**Cara unduh dan ekstrak:**
+1. Klik tautan **KhanzaHMSWindows12-26.rar** di atas. Bila browser membuka halaman Release, klik nama berkas tersebut untuk memulai unduhan.
+2. Setelah selesai, cocokkan ukuran berkas `828.999.179 byte` (bisa dicek lewat *Properties* di Windows). Untuk cek lebih teliti, jalankan `certutil -hashfile KhanzaHMSWindows12-26.rar SHA256` dan bandingkan dengan SHA256 di tabel.
+3. Simpan berkas ke folder dengan path pendek (mis. `D:\khanza\build\`) sebelum diekstrak dengan WinRAR (`Extract To`), agar tidak terkena batas panjang path Windows saat ekstraksi.
 
 ---
 
