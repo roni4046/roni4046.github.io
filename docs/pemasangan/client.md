@@ -12,6 +12,7 @@ Pada repositori resmi terbaru `mas-elkhanza/SIMRS-Khanza`, konfigurasi kompilasi
 * Unduh **JDK 25** dari [halaman unduhan Bell-Soft Java 25](https://bell-sw.com/pages/downloads/?version=java-25&vtabs=true), pilih installer untuk Windows (misalnya BellSoft Liberica JDK 25), lalu jalankan file instalasinya. Boleh juga memakai Oracle JDK 25 atau OpenJDK 25 selama versinya 25.
 * Di Windows, atur *Environment Variables* (pengaturan jalur program sistem): buat variabel `JAVA_HOME` mengarah ke folder instalasi JDK 25, lalu tambahkan `%JAVA_HOME%\bin` ke variabel `Path`.
 * Cek di Command Prompt/Terminal dengan `java -version` untuk memastikan versi 25 sudah aktif. *(Catatan: jika Anda memakai paket rilis Khanza versi lama sebelum pembaruan terbaru, versinya mungkin masih memakai Java 8 atau 11; cocokkan dengan rilis yang Anda pakai).*
+* Bila di satu PC perlu menjalankan **SIMRS versi lama (JDK 15)** dan **versi terbaru (JDK 25)** bergantian, ikuti [Panduan instalasi JDK 15 & JDK 25](../panduan/instalasi-jdk-15-jdk-25-simrs-khanza.md) yang menyediakan installer unduhan langsung dan langkah menukar default program `.jar`.
 
 ## 2. Siapkan Folder Aplikasi & Pendukung
 

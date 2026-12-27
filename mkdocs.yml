@@ -68,6 +68,7 @@ nav:
       - Batal pendaftaran Mobile JKN: panduan/batal-pendaftaran-jkn.md
       - Dashboard kepatuhan SIPATUH: panduan/sipatuh-kepatuhan.md
       - Panduan Rilis & Versi SIMRS / SIMKES Khanza: panduan/panduan-rilis-versi-simrs-khanza.md
+      - Instalasi JDK 15 & JDK 25 untuk SIMRS Khanza: panduan/instalasi-jdk-15-jdk-25-simrs-khanza.md
   - Panduan Pemasangan:
       - Ringkasan & arsitektur: pemasangan/index.md
       - Download & install Ubuntu Server (26.04.1 LTS): pemasangan/ubuntu-server-download-install.md

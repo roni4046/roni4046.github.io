@@ -29,6 +29,7 @@ Saya menulis apa yang benar-benar saya coba dan perbaiki, termasuk jalan buntu y
 | Mau cek kerja service antrean, Task ID, atau beda JAR lama vs GitHub | [Analisis KhanzaHMSServiceMobileJKN](panduan/analisis-khanzahmsservicemobilejkn.md) |
 | Mau pantau antrean Mobile JKN | [Enam menu JKN](panduan/menu-jkn-mobile.md), [aturan Task ID 1-7](panduan/task-id-mobile-jkn.md), [referensi pendaftaran](panduan/referensi-pendaftaran-jkn.md), [antrean per tanggal](panduan/antrean-per-tanggal-jkn.md), [batal pendaftaran](panduan/batal-pendaftaran-jkn.md) |
 | Mau cek delapan indikator kepatuhan RS | [Dashboard kepatuhan SIPATUH](panduan/sipatuh-kepatuhan.md) |
+| Mau pasang JDK 15 & JDK 25 untuk jalankan SIMRS lama dan baru bergantian | [Instalasi JDK 15 & JDK 25](panduan/instalasi-jdk-15-jdk-25-simrs-khanza.md) |
 | Mau cek rutin harian | [Checklist harian](checklist/harian.md) |
 
 ## Membuat SEP: pilih sesuai kasus
