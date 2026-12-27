@@ -2,6 +2,8 @@
 
 Server bertugas menyimpan semua data rumah sakit di satu tempat pusat.
 
+Belum ada Ubuntu Server-nya? Mulai dari [Download & install Ubuntu Server (26.04.1 LTS)](ubuntu-server-download-install.md), lalu lanjut ke langkah di halaman ini.
+
 !!! warning "Sesuaikan dengan kondisi rumah sakitmu"
     Alamat IP, nama database, dan akun di bawah ini adalah contoh. Koordinasikan dengan kebijakan jaringan dan keamanan rumah sakit sebelum menerapkannya. Jangan menulis kata sandi asli ke situs publik ini.
 

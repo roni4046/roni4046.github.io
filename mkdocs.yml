@@ -70,6 +70,7 @@ nav:
       - Panduan Rilis & Versi SIMRS / SIMKES Khanza: panduan/panduan-rilis-versi-simrs-khanza.md
   - Panduan Pemasangan:
       - Ringkasan & arsitektur: pemasangan/index.md
+      - Download & install Ubuntu Server (26.04.1 LTS): pemasangan/ubuntu-server-download-install.md
       - Sisi server (Ubuntu): pemasangan/server.md
       - Sisi client (komputer petugas): pemasangan/client.md
   - Tutorial Lanjutan:

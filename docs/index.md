@@ -13,6 +13,7 @@ Saya menulis apa yang benar-benar saya coba dan perbaiki, termasuk jalan buntu y
 |---|---|
 | Lihat profil & CV penulis | [Profil Roni Saputra](profil.md) |
 | Pasang SIMRS Khanza dari awal | [Panduan pemasangan](pemasangan/index.md) |
+| Download & install Ubuntu Server dari ISO sampai reboot | [Panduan Ubuntu Server 26.04.1 LTS](pemasangan/ubuntu-server-download-install.md) |
 | Baru pakai dokumentasi ini | [Cara pakai](panduan/cara-pakai.md) |
 | Ada gangguan sekarang | [Alur penanganan](panduan/alur-support.md) dan [format laporan](panduan/standar-laporan.md) |
 | Mau mencari kasus yang pernah terjadi | [Daftar kasus](pemecahan-masalah/index.md) |
