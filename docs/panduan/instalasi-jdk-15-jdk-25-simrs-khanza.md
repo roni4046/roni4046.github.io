@@ -40,15 +40,6 @@ Kelima installer berikut sudah disimpan sebagai aset [GitHub Release `jdk-khanza
 | **Satu default program `.jar` pada satu waktu** | Windows hanya mengaitkan satu JDK sebagai default untuk `.jar`. Untuk versi lain, pakai **klik kanan → Open with → Choose another app**, atau ganti default lewat *Properties → Opens with → Change*. |
 | **Tutup aplikasi sebelum mengganti versi** | Ganti default program **tidak mengubah jendela yang sudah terbuka**. `antrianloket.jar` dan launcher SIMRS yang masih jalan harus ditutup dulu, lalu dibuka kembali lewat `.bat`. |
 
-### Pelurusan dari berkas yang diunggah
-
-Catatan asli di lampiran menyebut *"JDK 15 via BellSoft tidak tersedia"* dan *"Oracle JDK 15 arsip butuh akun Oracle"*. Keduanya perlu dibaca dengan batas berikut:
-
-- Halaman unduhan BellSoft saat ini memang hanya menawarkan JDK 8, 11, 17, 21, 25, dan 27, **tetapi arsip BellSoft Liberica JDK 15 Full ada**. Metadata MSI di Release ini menunjukkan `ProductName: Liberica JDK 15 Full (64-bit)`, `Manufacturer: BellSoft`, `ProductVersion: 15.0.2.10` (nama berkas `15.0.1+9`).
-- `jdk15.0.1+9-windows-amd64.exe` bertanda tangan digital **Oracle America, Inc.** (Oracle OpenJDK 15, terverifikasi lewat *Authenticode*). Installer ini bisa langsung diunduh dari Release di atas **tanpa akun Oracle**. Akun Oracle hanya diperlukan bila mengunduh Oracle Java SE 15 dari halaman arsip resmi Oracle.
-
-Jadi kelima berkas di atas memberi pilihan pasangan vendor yang berbeda tanpa harus login ke mana-mana.
-
 ---
 
 ## 2. Perbandingan JDK 15 vs JDK 25 untuk SIMRS Khanza
