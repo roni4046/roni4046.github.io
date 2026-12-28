@@ -118,21 +118,18 @@ Karena dua JDK berasal dari vendor berbeda, ikon default file `.jar` di Windows 
 !!! warning "Jangan klik langsung `khanza.jar` saat `Path` masih memuat JDK versi lain"
     `khanza.jar` versi terbaru adalah bytecode Java 25 dan memakai pustaka JavaFX 25 dari folder `lib` aplikasi. Bila dijalankan langsung dengan JDK 25 sementara `C:\Program Files\BellSoft\LibericaJDK-15-Full\bin` ada di `Path`, JDK 25 akan memuat `glass.dll` dan `prism_*.dll` milik JDK 15, lalu crash dengan `EXCEPTION_ACCESS_VIOLATION` dan berkas `hs_err_pid*.log`. Selalu jalankan lewat `.bat` yang mengunci folder `lib`, atau samakan `JAVA_HOME`/`Path` sepenuhnya.
 
-### Langkah 1: Siapkan folder SIMRS
+### Langkah 1: Buka folder software SIMRS Khanza yang sudah terpasang
 
-```text
-D:\SIMRS\Lama\antrianloket.jar     (atau khanza.jar versi lama, JDK 15)
-D:\SIMRS\Baru\khanza.jar           (atau SIMRSKhanza.jar versi terbaru, JDK 25)
-```
-
-Letakkan juga launcher `.bat` yang biasa dipakai (misalnya `Aplikasi.bat`, `AntrianLoket.bat`) di folder instalasi SIMRS masing-masing.
+1. Buka folder instalasi **SIMRS Khanza versi terbaru** yang sudah ada di PC (misalnya `D:\C\Programs\KhanzaHMSWindows-20261206T030502Z-1-002\KhanzaHMSWindows12\`).
+2. Pastikan di dalamnya ada `khanza.jar` dan launcher **`Aplikasi.bat`** (bersama `AntrianLoket.bat` dan folder `lib`).
+3. **Klik kanan `Aplikasi.bat` → Edit with Notepad**, lalu lanjut ke Langkah 2.
 
 ### Langkah 2: Edit `Aplikasi.bat` untuk SIMRS terbaru (JDK 25)
 
 Ini perbaikan langsung bila **aplikasi SIMRS tidak terbuka** dan muncul berkas `hs_err_pid*.log` (crash `EXCEPTION_ACCESS_VIOLATION` / `NoSuchMethodError`). `Aplikasi.bat` bawaan hanya membaca `JAVA_HOME` sistem, jadi bila `JAVA_HOME` masih menunjuk ke JDK 15, SIMRS versi terbaru (bytecode Java 25) gagal jalan.
 
 1. Tutup semua jendela SIMRS Khanza dan `antrianloket.jar` yang masih terbuka.
-2. Buka `Aplikasi.bat` di folder instalasi SIMRS terbaru (misalnya `D:\C\Programs\...\KhanzaHMSWindows12\Aplikasi.bat`) dengan *Notepad*.
+2. Di *Notepad* yang sudah terbuka dari Langkah 1, pastikan berkas yang diedit adalah `Aplikasi.bat` dari folder instalasi SIMRS terbaru.
 3. Ganti **seluruh isinya** dengan teks di bawah, lalu simpan dengan nama `Aplikasi.bat` (bukan `Aplikasi.bat.txt`).
 4. Klik dua kali `Aplikasi.bat` untuk menjalankan SIMRS.
 
