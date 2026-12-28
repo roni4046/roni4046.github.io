@@ -127,29 +127,7 @@ D:\SIMRS\Baru\khanza.jar           (atau SIMRSKhanza.jar versi terbaru, JDK 25)
 
 Letakkan juga launcher `.bat` yang biasa dipakai (misalnya `Aplikasi.bat`, `AntrianLoket.bat`) di folder instalasi SIMRS masing-masing.
 
-### Langkah 2: Samakan `JAVA_HOME` dan `Path` dengan JDK yang dipakai
-
-Cara paling aman tanpa mengubah pengaturan sistem Windows tiap kali pindah versi: buat **launcher `.bat` sendiri** yang men-set `JAVA_HOME` dan `Path` secara lokal, lalu memanggil `Aplikasi.bat` dari folder SIMRS.
-
-```cmd
-@echo off
-set "JAVA_HOME=C:\Program Files\Java\jdk-25.0.5.0.3"
-set "PATH=%JAVA_HOME%\bin;%PATH%"
-call "D:\C\Programs\KhanzaHMSWindows-20261206T030502Z-1-002\KhanzaHMSWindows12\Aplikasi.bat"
-```
-
-Untuk SIMRS versi lama (JDK 15), ganti dua baris atas menjadi:
-
-```cmd
-set "JAVA_HOME=C:\Program Files\BellSoft\LibericaJDK-15-Full"
-set "PATH=%JAVA_HOME%\bin;%PATH%"
-```
-
-Lalu panggil `Aplikasi.bat` dari folder SIMRS lama. Sesuaikan path dengan lokasi instalasi JDK dan folder SIMRS di PC Anda. Cek dulu di `cmd` dengan `echo %JAVA_HOME%` dan `java -version` sebelum menjalankan.
-
-Bila lebih suka mengubah pengaturan sistem: buka *System Properties → Environment Variables*, lalu atur `JAVA_HOME` dan awali `Path` dengan `%JAVA_HOME%\bin` sesuai JDK yang dipakai. **Keluarkan** folder `bin` JDK versi lain dari `Path` saat memakai JDK 25 supaya `glass.dll` versi lama tidak ikut terbaca.
-
-### Cara edit `Aplikasi.bat` untuk SIMRS terbaru (JDK 25)
+### Langkah 2: Edit `Aplikasi.bat` untuk SIMRS terbaru (JDK 25)
 
 Ini perbaikan langsung bila **aplikasi SIMRS tidak terbuka** dan muncul berkas `hs_err_pid*.log` (crash `EXCEPTION_ACCESS_VIOLATION` / `NoSuchMethodError`). `Aplikasi.bat` bawaan hanya membaca `JAVA_HOME` sistem, jadi bila `JAVA_HOME` masih menunjuk ke JDK 15, SIMRS versi terbaru (bytecode Java 25) gagal jalan.
 
@@ -209,7 +187,7 @@ Cara alternatif menukar default: klik kanan sembarang `.jar` → **Properties** 
 Ini bagian yang sering terlewat setelah *Choose default*:
 
 1. **Tutup `antrianloket.jar`** dan jendela SIMRS Khanza lain yang masih terbuka (juga launcher `.bat` yang masih berjalan). Windows hanya membaca *default program* dan `Path` saat aplikasi diluncurkan, jadi jendela lama tetap memakai JDK lama walaupun pengaturan sudah diganti.
-2. **Klik launcher `.bat` dari Langkah 2** (atau `Aplikasi.bat` setelah `JAVA_HOME`/`Path` disesuaikan) untuk menjalankan SIMRS Khanza versi pilihan, misalnya **versi lama dengan JDK 15**.
+2. **Klik launcher `.bat` dari folder SIMRS versi yang dipilih** (untuk SIMRS terbaru, pakai `Aplikasi.bat` yang sudah diedit di Langkah 2) untuk menjalankan SIMRS Khanza.
 3. Pastikan aplikasi benar-benar tampil dan bisa dipakai sebelum meninggalkan PC.
 
 ### Langkah 5: Kembali ke SIMRS Khanza versi terbaru (cara terbalik)
@@ -217,7 +195,7 @@ Ini bagian yang sering terlewat setelah *Choose default*:
 Lakukan urutan yang sama secara terbalik:
 
 1. **Tutup** SIMRS Khanza versi lama / `antrianloket.jar` yang sedang berjalan.
-2. Ganti `JAVA_HOME` dan `Path` ke **JDK 25** lewat launcher `.bat` atau Environment Variables.
+2. Pakai `Aplikasi.bat` yang sudah diedit untuk **JDK 25** di Langkah 2.
 3. Bila memakai *Choose default* sebagai penanda: klik kanan `.jar` → **Open with** → **Choose another app** → pilih **JDK 25** → centang **Always use this app to open .jar files** → **OK**.
 4. **Klik lagi launcher `.bat`** untuk menjalankan **SIMRS Khanza versi terbaru** memakai JDK 25.
 
@@ -249,7 +227,7 @@ dir "C:\Program Files\Java\"
 dir "C:\Program Files\BellSoft\"
 ```
 
-Ketiga baris pertama harus menunjuk **satu versi JDK yang sama** dengan SIMRS yang akan dijalankan. Bila tidak, perbarui `JAVA_HOME` dan `Path` seperti Langkah 2 sebelum membuka `.bat`.
+Ketiga baris pertama berguna untuk memeriksa JDK sistem. Bila SIMRS terbaru tidak terbuka, perbaiki `Aplikasi.bat` seperti Langkah 2 agar `JAVA_HOME` dan `Path` terkunci ke JDK 25 saat `.bat` dijalankan.
 
 ---
 
@@ -262,8 +240,8 @@ Ketiga baris pertama harus menunjuk **satu versi JDK yang sama** dengan SIMRS ya
 | Default sudah diganti, tapi SIMRS yang muncul tetap versi lama | `antrianloket.jar` atau `.bat` lama masih berjalan | Tutup semua jendela SIMRS/`antrianloket.jar`, lalu klik `.bat` lagi. |
 | Ikon `.jar` sama untuk keduanya | Kedua JDK berasal dari vendor yang sama | Pasang salah satu versi dengan vendor lain (Oracle vs BellSoft). |
 | Tidak bisa unduh Oracle JDK 15 dari arsip | Halaman arsip Oracle butuh akun | Pakai [Oracle OpenJDK 15 EXE](https://github.com/roni4046/roni4046.github.io/releases/download/jdk-khanza-15-25/jdk15.0.1%2B9-windows-amd64.exe) atau [BellSoft Liberica JDK 15 MSI](https://github.com/roni4046/roni4046.github.io/releases/download/jdk-khanza-15-25/bellsoft.jdk15.0.1%2B9-windows-amd64.msi) dari Release ini. |
-| `JAVA_HOME` atau `Path` salah | Keduanya masih menunjuk ke JDK lama setelah instalasi baru, atau beda versi satu sama lain | Samakan `JAVA_HOME` dan `Path` dengan JDK yang dipakai lewat launcher `.bat` dari Langkah 2; cek dengan `echo %JAVA_HOME%`, `where java`, dan `java -version`. |
-| **SIMRS tidak terbuka**, muncul `hs_err_pid*.log`, `EXCEPTION_ACCESS_VIOLATION`, `com.sun.glass.ui.win.WinApplication._runLoop`, atau `NoSuchMethodError` | JDK 25 memuat `glass.dll` / `prism_*.dll` dari folder `bin` JDK 15 karena `JAVA_HOME`/`Path` menunjuk ke JDK 15, atau `khanza.jar` diklik langsung tanpa `-Djava.library.path` dari `Aplikasi.bat` | Ikuti [Cara edit `Aplikasi.bat` untuk SIMRS terbaru (JDK 25)](#cara-edit-aplikasibat-untuk-simrs-terbaru-jdk-25): kunci `JAVA_HOME`/`Path` ke JDK 25 dan jalankan lewat `.bat`, **jangan klik langsung `khanza.jar`**. |
+| `JAVA_HOME` atau `Path` salah | Keduanya masih menunjuk ke JDK lama setelah instalasi baru, atau beda versi satu sama lain | Edit `Aplikasi.bat` seperti Langkah 2 agar `JAVA_HOME`/`Path` terkunci ke JDK 25; cek sistem dengan `echo %JAVA_HOME%`, `where java`, dan `java -version`. |
+| **SIMRS tidak terbuka**, muncul `hs_err_pid*.log`, `EXCEPTION_ACCESS_VIOLATION`, `com.sun.glass.ui.win.WinApplication._runLoop`, atau `NoSuchMethodError` | JDK 25 memuat `glass.dll` / `prism_*.dll` dari folder `bin` JDK 15 karena `JAVA_HOME`/`Path` menunjuk ke JDK 15, atau `khanza.jar` diklik langsung tanpa `-Djava.library.path` dari `Aplikasi.bat` | Ikuti [Langkah 2: Edit `Aplikasi.bat` untuk SIMRS terbaru (JDK 25)](#langkah-2-edit-aplikasibat-untuk-simrs-terbaru-jdk-25): kunci `JAVA_HOME`/`Path` ke JDK 25 dan jalankan lewat `.bat`, **jangan klik langsung `khanza.jar`**. |
 
 ---
 
