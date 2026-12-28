@@ -2,7 +2,7 @@
 
 Untuk petugas IT / admin SIMRS Khanza di PC petugas yang perlu menjalankan **SIMRS Khanza versi lama (JDK 15)** dan **versi terbaru (JDK 25)** di satu komputer, tanpa saling mengganggu, dan mudah dibedakan dari ikon default program Windows.
 
-**Ringkasan satu kalimat:** pasang satu JDK 15 dan satu JDK 25 dari **vendor yang berbeda**, lalu ganti *default program* `.jar` dan tutup aplikasi yang masih berjalan sebelum menjalankan launcher `.bat` versi yang diinginkan.
+**Ringkasan satu kalimat:** pasang satu JDK 15 dan satu JDK 25 dari **vendor yang berbeda**, samakan `JAVA_HOME` dan `Path` dengan JDK yang dipakai, tutup aplikasi yang masih berjalan, lalu jalankan launcher `.bat` versi yang diinginkan.
 
 ---
 
@@ -39,6 +39,8 @@ Kelima installer berikut sudah disimpan sebagai aset [GitHub Release `jdk-khanza
 | **Bedakan vendor antara JDK 15 dan JDK 25** | Tujuannya agar ikon default file `.jar` di Windows berbeda, sehingga sekilas terlihat mana yang akan dibuka JDK 15 dan mana yang JDK 25. |
 | **Satu default program `.jar` pada satu waktu** | Windows hanya mengaitkan satu JDK sebagai default untuk `.jar`. Untuk versi lain, pakai **klik kanan → Open with → Choose another app**, atau ganti default lewat *Properties → Opens with → Change*. |
 | **Tutup aplikasi sebelum mengganti versi** | Ganti default program **tidak mengubah jendela yang sudah terbuka**. `antrianloket.jar` dan launcher SIMRS yang masih jalan harus ditutup dulu, lalu dibuka kembali lewat `.bat`. |
+| **`JAVA_HOME` dan `Path` harus satu versi dengan JDK yang dipakai** | `Aplikasi.bat` memakai `%JAVA_HOME%\bin\java.exe`, sedangkan `AntrianLoket.bat` memakai `java` dari `Path`. Kalau keduanya menunjuk ke versi yang berbeda dari `.jar` yang dijalankan, aplikasi bisa crash dan membuat berkas `hs_err_pid*.log`. |
+| **Jalankan lewat `.bat`, bukan klik langsung `khanza.jar`** | `Aplikasi.bat` mengunci `-Djava.library.path` ke folder `lib` aplikasi yang berisi pustaka JavaFX sesuai versi build. Klik langsung `.jar` membiarkan Windows mencari pustaka itu di `Path`, sehingga bisa mengambil `glass.dll` dari JDK versi lain. |
 
 ---
 
@@ -111,7 +113,10 @@ Versi yang tampil di `java -version` biasanya adalah yang terakhir dipasang (yan
 
 ## 5. Cara menjalankan SIMRS lama dan baru bergantian (inti panduan)
 
-Karena dua JDK berasal dari vendor berbeda, ikon default file `.jar` di Windows akan berbeda. Atur default program, **tutup aplikasi yang masih terbuka**, lalu jalankan launcher `.bat`.
+Karena dua JDK berasal dari vendor berbeda, ikon default file `.jar` di Windows akan berbeda. Ikon hanya penanda visual: yang menentukan versi saat aplikasi jalan adalah **`JAVA_HOME`, `Path`, dan launcher `.bat`**.
+
+!!! warning "Jangan klik langsung `khanza.jar` saat `Path` masih memuat JDK versi lain"
+    `khanza.jar` versi terbaru adalah bytecode Java 25 dan memakai pustaka JavaFX 25 dari folder `lib` aplikasi. Bila dijalankan langsung dengan JDK 25 sementara `C:\Program Files\BellSoft\LibericaJDK-15-Full\bin` ada di `Path`, JDK 25 akan memuat `glass.dll` dan `prism_*.dll` milik JDK 15, lalu crash dengan `EXCEPTION_ACCESS_VIOLATION` dan berkas `hs_err_pid*.log`. Selalu jalankan lewat `.bat` yang mengunci folder `lib`, atau samakan `JAVA_HOME`/`Path` sepenuhnya.
 
 ### Langkah 1: Siapkan folder SIMRS
 
@@ -122,7 +127,29 @@ D:\SIMRS\Baru\khanza.jar           (atau SIMRSKhanza.jar versi terbaru, JDK 25)
 
 Letakkan juga launcher `.bat` yang biasa dipakai (misalnya `Aplikasi.bat`, `AntrianLoket.bat`) di folder instalasi SIMRS masing-masing.
 
-### Langkah 2: Pilih default program (Choose default)
+### Langkah 2: Samakan `JAVA_HOME` dan `Path` dengan JDK yang dipakai
+
+Cara paling aman tanpa mengubah pengaturan sistem Windows tiap kali pindah versi: buat **launcher `.bat` sendiri** yang men-set `JAVA_HOME` dan `Path` secara lokal, lalu memanggil `Aplikasi.bat` dari folder SIMRS.
+
+```cmd
+@echo off
+set "JAVA_HOME=C:\Program Files\Java\jdk-25.0.5.0.3"
+set "PATH=%JAVA_HOME%\bin;%PATH%"
+call "D:\C\Programs\KhanzaHMSWindows-20261206T030502Z-1-002\KhanzaHMSWindows12\Aplikasi.bat"
+```
+
+Untuk SIMRS versi lama (JDK 15), ganti dua baris atas menjadi:
+
+```cmd
+set "JAVA_HOME=C:\Program Files\BellSoft\LibericaJDK-15-Full"
+set "PATH=%JAVA_HOME%\bin;%PATH%"
+```
+
+Lalu panggil `Aplikasi.bat` dari folder SIMRS lama. Sesuaikan path dengan lokasi instalasi JDK dan folder SIMRS di PC Anda. Cek dulu di `cmd` dengan `echo %JAVA_HOME%` dan `java -version` sebelum menjalankan.
+
+Bila lebih suka mengubah pengaturan sistem: buka *System Properties → Environment Variables*, lalu atur `JAVA_HOME` dan awali `Path` dengan `%JAVA_HOME%\bin` sesuai JDK yang dipakai. **Keluarkan** folder `bin` JDK versi lain dari `Path` saat memakai JDK 25 supaya `glass.dll` versi lama tidak ikut terbaca.
+
+### Langkah 3: Pilih default program (Choose default, opsional sebagai penanda)
 
 1. Klik kanan file `.jar` yang ingin dijalankan → **Open with** → **Choose another app**.
 2. Pilih JDK yang sesuai:
@@ -133,50 +160,52 @@ Letakkan juga launcher `.bat` yang biasa dipakai (misalnya `Aplikasi.bat`, `Antr
 
 Cara alternatif menukar default: klik kanan sembarang `.jar` → **Properties** → bagian **Opens with** → **Change** → pilih JDK → **Apply** → **OK**.
 
-### Langkah 3: Tutup `antrianloket.jar` yang sudah terbuka, lalu klik `.bat`
+### Langkah 4: Tutup `antrianloket.jar` yang sudah terbuka, lalu klik `.bat`
 
 Ini bagian yang sering terlewat setelah *Choose default*:
 
-1. **Tutup `antrianloket.jar`** dan jendela SIMRS Khanza lain yang masih terbuka (juga launcher `.bat` yang masih berjalan). Windows hanya membaca *default program* saat aplikasi diluncurkan, jadi jendela lama tetap memakai JDK lama walaupun default sudah diganti.
-2. **Klik aplikasi `.bat`** (mis. `Aplikasi.bat` atau launcher SIMRS yang sedang dipakai) untuk menjalankan SIMRS Khanza sesuai JDK yang baru dipilih, misalnya **versi lama dengan JDK 15**.
+1. **Tutup `antrianloket.jar`** dan jendela SIMRS Khanza lain yang masih terbuka (juga launcher `.bat` yang masih berjalan). Windows hanya membaca *default program* dan `Path` saat aplikasi diluncurkan, jadi jendela lama tetap memakai JDK lama walaupun pengaturan sudah diganti.
+2. **Klik launcher `.bat` dari Langkah 2** (atau `Aplikasi.bat` setelah `JAVA_HOME`/`Path` disesuaikan) untuk menjalankan SIMRS Khanza versi pilihan, misalnya **versi lama dengan JDK 15**.
 3. Pastikan aplikasi benar-benar tampil dan bisa dipakai sebelum meninggalkan PC.
 
-### Langkah 4: Kembali ke SIMRS Khanza versi terbaru (cara terbalik)
+### Langkah 5: Kembali ke SIMRS Khanza versi terbaru (cara terbalik)
 
 Lakukan urutan yang sama secara terbalik:
 
 1. **Tutup** SIMRS Khanza versi lama / `antrianloket.jar` yang sedang berjalan.
-2. Klik kanan file `.jar` → **Open with** → **Choose another app** → pilih **JDK 25** → centang **Always use this app to open .jar files** → **OK**.
-3. **Klik lagi aplikasi `.bat`** untuk menjalankan **SIMRS Khanza versi terbaru** memakai JDK 25.
+2. Ganti `JAVA_HOME` dan `Path` ke **JDK 25** lewat launcher `.bat` atau Environment Variables.
+3. Bila memakai *Choose default* sebagai penanda: klik kanan `.jar` → **Open with** → **Choose another app** → pilih **JDK 25** → centang **Always use this app to open .jar files** → **OK**.
+4. **Klik lagi launcher `.bat`** untuk menjalankan **SIMRS Khanza versi terbaru** memakai JDK 25.
 
 ```mermaid
 flowchart TD
-  A["Pilih default .jar<br/>Open with / Choose another app"] --> B["Tutup antrianloket.jar<br/>dan SIMRS yang masih terbuka"]
+  A["Tutup antrianloket.jar<br/>dan SIMRS yang masih terbuka"] --> B["Set JAVA_HOME &amp; Path<br/>ke JDK versi pilihan"]
   B --> C["Klik launcher .bat<br/>jalankan SIMRS versi pilihan"]
   C --> D{"Mau pindah versi?"}
   D -- "Ya, ke versi terbaru" --> E["Tutup aplikasi berjalan"]
-  E --> F["Choose another app -> JDK 25<br/>centang Always use this app"]
+  E --> F["Set JAVA_HOME &amp; Path ke JDK 25<br/>opsional: Choose another app"]
   F --> C
   D -- "Ya, ke versi lama" --> G["Tutup aplikasi berjalan"]
-  G --> H["Choose another app -> JDK 15<br/>centang Always use this app"]
+  G --> H["Set JAVA_HOME &amp; Path ke JDK 15<br/>opsional: Choose another app"]
   H --> C
   D -- "Tidak" --> I["Selesai"]
 ```
 
-> **Kenapa harus tutup dulu?** Ikon dan *Open with* mengatur program pembuka `.jar` saat proses dimulai. Proses Java yang sudah berjalan tidak otomatis berpindah ke JDK lain hanya karena default Windows diubah.
+> **Kenapa harus tutup dulu?** `JAVA_HOME`, `Path`, dan *Open with* hanya dibaca saat proses dimulai. Proses Java yang sudah berjalan tidak otomatis berpindah ke JDK lain hanya karena pengaturan Windows diubah.
 
 ---
 
 ## 6. Cara cek versi Java yang terpasang
 
 ```cmd
+echo %JAVA_HOME%
 where java
 java -version
 dir "C:\Program Files\Java\"
 dir "C:\Program Files\BellSoft\"
 ```
 
-Bila `java -version` menunjukkan versi yang tidak sesuai kebutuhan, gunakan path lengkap ke `java.exe` milik JDK yang diinginkan, atau atur ulang *default program* `.jar` seperti Langkah 2.
+Ketiga baris pertama harus menunjuk **satu versi JDK yang sama** dengan SIMRS yang akan dijalankan. Bila tidak, perbarui `JAVA_HOME` dan `Path` seperti Langkah 2 sebelum membuka `.bat`.
 
 ---
 
@@ -189,7 +218,8 @@ Bila `java -version` menunjukkan versi yang tidak sesuai kebutuhan, gunakan path
 | Default sudah diganti, tapi SIMRS yang muncul tetap versi lama | `antrianloket.jar` atau `.bat` lama masih berjalan | Tutup semua jendela SIMRS/`antrianloket.jar`, lalu klik `.bat` lagi. |
 | Ikon `.jar` sama untuk keduanya | Kedua JDK berasal dari vendor yang sama | Pasang salah satu versi dengan vendor lain (Oracle vs BellSoft). |
 | Tidak bisa unduh Oracle JDK 15 dari arsip | Halaman arsip Oracle butuh akun | Pakai [Oracle OpenJDK 15 EXE](https://github.com/roni4046/roni4046.github.io/releases/download/jdk-khanza-15-25/jdk15.0.1%2B9-windows-amd64.exe) atau [BellSoft Liberica JDK 15 MSI](https://github.com/roni4046/roni4046.github.io/releases/download/jdk-khanza-15-25/bellsoft.jdk15.0.1%2B9-windows-amd64.msi) dari Release ini. |
-| `JAVA_HOME` salah | `Path` masih menunjuk ke JDK lama setelah instalasi baru | Perbarui `JAVA_HOME` dan `Path` ke folder `bin` JDK yang dipakai, atau panggil `java.exe` dengan path lengkap. |
+| `JAVA_HOME` atau `Path` salah | Keduanya masih menunjuk ke JDK lama setelah instalasi baru, atau beda versi satu sama lain | Samakan `JAVA_HOME` dan `Path` dengan JDK yang dipakai lewat launcher `.bat` dari Langkah 2; cek dengan `echo %JAVA_HOME%`, `where java`, dan `java -version`. |
+| Muncul `hs_err_pid*.log`, `EXCEPTION_ACCESS_VIOLATION`, `com.sun.glass.ui.win.WinApplication._runLoop`, atau `NoSuchMethodError` saat membuka SIMRS | JDK 25 memuat `glass.dll` / `prism_*.dll` dari folder `bin` JDK 15 karena `JAVA_HOME`/`Path` menunjuk ke JDK 15, atau `khanza.jar` diklik langsung tanpa `-Djava.library.path` dari `Aplikasi.bat` | Tutup aplikasi, jalankan lewat launcher `.bat` yang men-set `JAVA_HOME` dan `Path` ke JDK 25 (Langkah 2), dan **jangan klik langsung `khanza.jar`** bila folder `bin` JDK 15 masih ada di `Path`. Folder `lib` aplikasi sudah berisi JavaFX 25 yang cocok. |
 
 ---
 
@@ -199,10 +229,10 @@ Bila `java -version` menunjukkan versi yang tidak sesuai kebutuhan, gunakan path
 - [ ] JDK 15 terpasang (satu vendor saja: Oracle **atau** BellSoft)
 - [ ] JDK 25 terpasang (satu vendor saja: Oracle **atau** BellSoft)
 - [ ] Vendor JDK 15 berbeda dari vendor JDK 25 (ikon `.jar` berbeda)
-- [ ] `java -version`, `javac -version`, dan `where java` bisa dijalankan
+- [ ] `echo %JAVA_HOME%`, `java -version`, `javac -version`, dan `where java` bisa dijalankan dan menunjuk satu versi yang sama
 - [ ] File `.jar` SIMRS lama dan baru tersedia di folder masing-masing
-- [ ] Uji: **Choose another app → JDK 15**, tutup `antrianloket.jar`, klik `.bat`, SIMRS lama berjalan
-- [ ] Uji balik: tutup SIMRS lama, **Choose another app → JDK 25**, klik `.bat`, SIMRS terbaru berjalan
+- [ ] Uji: tutup `antrianloket.jar`, set `JAVA_HOME`/`Path` ke JDK 15 lewat launcher `.bat`, klik `.bat`, SIMRS lama berjalan
+- [ ] Uji balik: tutup SIMRS lama, set `JAVA_HOME`/`Path` ke JDK 25 lewat launcher `.bat`, klik `.bat`, SIMRS terbaru berjalan tanpa `hs_err_pid*.log`
 - [ ] Catat lokasi instalasi kedua JDK untuk referensi berikutnya
 
 ---
