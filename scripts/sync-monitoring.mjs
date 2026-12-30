@@ -104,12 +104,15 @@ const json = JSON.stringify(data, null, 2);
 const html = readFileSync(PAGE, 'utf8');
 const marker = /(<script id="monitoring-data" type="application\/json">)[\s\S]*?(<\/script>)/;
 if (!marker.test(html)) throw new Error('Penanda data tidak ditemukan di index.html');
-const next = html.replace(marker, `$1\n${json}\n$2`);
+const eol = html.includes('\r\n') ? '\r\n' : '\n';
+const next = html.replace(marker, (_, awal, akhir) =>
+  awal + eol + json.split('\n').join(eol) + eol + akhir);
 
 const previous = html.match(marker)?.[0] || '';
-// Bandingkan isi tanpa timestamp agar tidak commit ulang bila angka belum berubah
+const nextBlock = next.match(marker)?.[0] || '';
+// Bandingkan blok data tanpa timestamp agar tidak commit ulang bila angka belum berubah
 const stripTime = s => s.replace(/"updatedAt": "[^"]*"/, '"updatedAt": ""');
-if (stripTime(previous) === stripTime(next)) {
+if (stripTime(previous) === stripTime(nextBlock)) {
   console.log('Tidak ada perubahan angka; halaman dibiarkan.');
   process.exit(0);
 }
