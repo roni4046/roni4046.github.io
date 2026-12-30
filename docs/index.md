@@ -31,7 +31,6 @@ Saya menulis apa yang benar-benar saya coba dan perbaiki, termasuk jalan buntu y
 | Mau cek delapan indikator kepatuhan RS | [Dashboard kepatuhan SIPATUH](panduan/sipatuh-kepatuhan.md) |
 | Mau pasang JDK 15 & JDK 25 untuk jalankan SIMRS lama dan baru bergantian | [Instalasi JDK 15 & JDK 25](panduan/instalasi-jdk-15-jdk-25-simrs-khanza.md) |
 | Mau cek rutin harian | [Checklist harian](checklist/harian.md) |
-| Mau lihat hasil monitoring akreditasi RME RS Budi Asta cepat, tanpa buka Google Sheet | [Monitoring Akreditasi RME](monitoring/) |
 
 ## Membuat SEP: pilih sesuai kasus
 
